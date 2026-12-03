@@ -61,14 +61,14 @@ function go(page, parameters = '') {
   if (location.hash !== url) location.hash = url;
   else openRoute();
 }
-function makeFrame(title, markup) {
+function makeFrame(title, markup, parent = document.body) {
   const frame = document.createElement('iframe');
   frame.title = title;
   frame.allow = 'microphone; autoplay';
   frame.hidden = true;
   frame.className = 'site-frame';
   frame.src = markup;
-  document.body.append(frame);
+  parent.append(frame);
   return frame;
 }
 function openRoute() {
@@ -111,14 +111,16 @@ function paint() {
   const view = finished ? 'complete' : current;
   const target = view === 'dashboard' || originalViews.has(view) ? view : 'engine';
   if (finished) completedFrom = current;
+  const sharedNav = target !== 'complete' && target !== 'review';
   if (target !== activeView) {
     activeView = target;
     for (const frame of frames.values()) frame.hidden = true;
     engineFrame.hidden = target !== 'engine';
-    document.getElementById('main-view').inert = target !== 'dashboard';
-    document.querySelector('.site-mobile-nav').hidden = target !== 'dashboard';
+    document.getElementById('main-view').inert = !sharedNav;
+    document.querySelector('#main-view > main').hidden = sharedNav && target !== 'dashboard';
+    document.querySelector('.site-mobile-nav').hidden = !sharedNav;
     if (originalViews.has(target) && !frames.has(target)) {
-      const frame = makeFrame(titles[current], 'variant/' + target + '.html');
+      const frame = makeFrame(titles[current], 'variant/' + target + '.html', sharedNav ? document.getElementById('main-view') : document.body);
       frames.set(target, frame);
       frame.addEventListener('load', () => {
         const doc = frame.contentDocument;
@@ -126,6 +128,16 @@ function paint() {
         setup(target, doc);
         queuePaint();
       });
+    }
+  }
+  if (sharedNav) {
+    for (const link of document.querySelectorAll('#sidebar a')) {
+      const selected = link.hash === '#' + current;
+      link.classList.toggle('bg-black', selected);
+      link.classList.toggle('text-white', selected);
+      link.classList.toggle('text-black', !selected);
+      if (selected) link.setAttribute('aria-current', 'page');
+      else link.removeAttribute('aria-current');
     }
   }
   const doc = screens.get(target);
@@ -141,11 +153,16 @@ function setup(view, doc) {
     const text = link.textContent.trim().replace(/\s+/g, ' ');
     const match = Object.entries(titles).find(([, title]) => text === title || text.startsWith(title + ' '));
     if (match) {
+      if (view === 'dashboard') link.classList.add('hover:bg-black', 'hover:text-white');
       link.href = '#' + match[0];
       bind(link, () => go(match[0]));
     }
   }
   const menu = node(doc, 'nav', '', 'site-mobile-nav');
+  if (view !== 'dashboard' && doc.getElementById('sidebar')) {
+    doc.getElementById('sidebar').hidden = true;
+    menu.hidden = true;
+  }
   menu.setAttribute('aria-label', '移动端导航');
   for (const name of ['dashboard', 'learn', 'review', 'wordbank']) {
     menu.append(control(doc, titles[name], () => go(name)));
@@ -612,7 +629,7 @@ function complete(doc) {
   }};
 }
 
-const engineFrame = makeFrame('学习练习', 'learning-engine.html');
+const engineFrame = makeFrame('学习练习', 'learning-engine.html', document.getElementById('main-view'));
 engineFrame.onload = () => {
   engine = engineFrame.contentWindow;
   if (typeof engine.spanishData !== 'function') return;

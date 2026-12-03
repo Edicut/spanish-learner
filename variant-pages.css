@@ -8,6 +8,23 @@
   border: 0;
   background: white;
 }
+#main-view { transition-property: color, background-color; }
+#main-view > .site-frame {
+  position: static;
+  flex: 1;
+  min-width: 0;
+  width: 0;
+}
+#sidebar { overflow-y: auto; }
+@media (max-width: 900px) {
+  body:has(#main-view > iframe:not([hidden])) {
+    display: grid;
+    grid-template-rows: minmax(0, 1fr) auto;
+    height: 100dvh;
+  }
+  body:has(#main-view > iframe:not([hidden])) #main-view { height: 100%; }
+  body:has(#main-view > iframe:not([hidden])) .site-mobile-nav { position: static; }
+}
 .site-mobile-nav { display: none; }
 .site-control,
 .site-catalogue select,

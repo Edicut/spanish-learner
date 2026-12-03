@@ -350,3 +350,6 @@ progress::-moz-progress-bar { background: var(--coral); }
   text-decoration: underline solid var(--coral) 3px;
   text-underline-offset: .2em;
 }
+
+.embedded-practice :is(.sidebar, .mobile-nav) { display: none; }
+.embedded-practice .main { margin-left: 0; padding-bottom: 0; min-width: 0; }
