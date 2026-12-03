@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#233fa0">
+<meta name="theme-color" content="#ffffff">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <title>¡Hola! 西班牙语学习助手</title>
@@ -233,7 +233,8 @@ body{font-family:'Segoe UI',system-ui,-apple-system,sans-serif;background:var(--
 .icon-sheet{display:none}
 .ui-icon{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0}
 </style>
-<link rel="stylesheet" href="shell.css?v=4">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@1,700;1,900&amp;display=swap">
+<link rel="stylesheet" href="shell.css?v=5">
 <link rel="stylesheet" href="library.css?v=2">
 <link rel="stylesheet" href="settings.css?v=2">
 <script src="word-photos.js?v=4" defer></script>
@@ -290,9 +291,12 @@ body{font-family:'Segoe UI',system-ui,-apple-system,sans-serif;background:var(--
         <div class="hero-copy">
           <h2 id="heroGreeting" lang="es">¡Hola!</h2>
           <p id="heroSummary"></p>
-          <button type="button" id="heroAction" class="hero-action"><span>开始学新词</span><svg class="ui-icon" aria-hidden="true" focusable="false"><use href="#i-arrow"></use></svg></button>
+          <div class="hero-actions">
+            <button type="button" id="heroAction" class="hero-action"><span>开始学新词</span></button>
+            <button type="button" class="hero-action hero-secondary" data-go="learn">学习新词</button>
+            <button type="button" class="hero-action hero-secondary" data-go="review">间隔复习</button>
+          </div>
         </div>
-        <div class="hero-art" aria-hidden="true"><div class="postcard"><img src="andalucia.jpg" alt="" width="840" height="560" fetchpriority="high"></div></div>
       </div>
       <section class="practice-block" aria-labelledby="practiceTitle">
         <div class="block-heading"><h2 id="practiceTitle">专项练习</h2></div>
