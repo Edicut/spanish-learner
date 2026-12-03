@@ -1,26 +1,37 @@
 <html vid="0"><head vid="1">
     <meta charset="UTF-8" vid="2">
     <meta name="viewport" content="width=device-width, initial-scale=1.0" vid="3">
-    <title vid="4">¡Hola! - 学习完成</title>
+    <title vid="4">¡Hola! - Meta Cumplida</title>
 
     <link rel="stylesheet" href="icons/icons.css">
     <style vid="7">
-        @import url('https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500;600;700&family=Quicksand:wght@400;500;600;700&display=swap');
-        .font-spanish-serif { font-family: 'Noto Serif', serif; }
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700;1,900&family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+        .font-spanish-serif { font-family: 'Playfair Display', serif; }
         .font-ui { font-family: 'Inter', sans-serif; }
 
-        @keyframes float {
-            0% { transform: translateY(0px); }
-            50% { transform: translateY(-15px); }
-            100% { transform: translateY(0px); }
-        }
-        .animate-float { animation: float 4s ease-in-out infinite; }
+        .bg-coral { background-color: #FF4D4D; }
+        .text-coral { color: #FF4D4D; }
+        .border-coral { border-color: #FF4D4D; }
 
-        .confetti-slow { animation: confetti-fall 3s linear infinite; }
-        @keyframes confetti-fall {
-            0% { transform: translateY(-10vh) rotate(0deg); opacity: 1; }
-            100% { transform: translateY(110vh) rotate(360deg); opacity: 0; }
+        @keyframes float {
+            0% { transform: translateY(0) rotate(0deg); }
+            50% { transform: translateY(-20px) rotate(10deg); }
+            100% { transform: translateY(0) rotate(0deg); }
         }
+
+        .confetti-shape {
+            position: absolute;
+            background-color: black;
+            animation: float 6s ease-in-out infinite;
+        }
+
+        .shape-1 { width: 40px; height: 40px; top: 15%; left: 10%; clip-path: polygon(50% 0%, 0% 100%, 100% 100%); animation-delay: 0s; }
+        .shape-2 { width: 30px; height: 30px; top: 25%; right: 15%; border-radius: 50%; animation-delay: 1s; }
+        .shape-3 { width: 50px; height: 50px; bottom: 20%; left: 15%; animation-delay: 2s; }
+        .shape-4 { width: 25px; height: 25px; top: 60%; right: 10%; clip-path: polygon(50% 0%, 100% 50%, 50% 100%, 0% 50%); animation-delay: 0.5s; }
+        .shape-5 { width: 15px; height: 15px; top: 40%; left: 25%; transform: rotate(45deg); animation-delay: 1.5s; }
+        .shape-6 { width: 60px; height: 10px; bottom: 30%; right: 20%; animation-delay: 2.5s; }
     </style>
 
   <style type="text/css">
@@ -518,9 +529,6 @@ video {
 [hidden]:where(:not([hidden="until-found"])) {
   display: none;
 }
-.pointer-events-none {
-  pointer-events: none;
-}
 .absolute {
   position: absolute;
 }
@@ -530,44 +538,35 @@ video {
 .inset-0 {
   inset: 0px;
 }
-.left-\[15\%\] {
-  left: 15%;
+.bottom-12 {
+  bottom: 3rem;
 }
-.left-\[25\%\] {
-  left: 25%;
+.right-12 {
+  right: 3rem;
 }
-.right-\[20\%\] {
-  right: 20%;
+.z-0 {
+  z-index: 0;
 }
-.top-\[10\%\] {
-  top: 10%;
+.z-10 {
+  z-index: 10;
 }
-.top-\[30\%\] {
-  top: 30%;
+.z-50 {
+  z-index: 50;
 }
-.top-\[60\%\] {
-  top: 60%;
-}
-.mb-1 {
-  margin-bottom: 0.25rem;
+.m-0 {
+  margin: 0px;
 }
 .mb-12 {
   margin-bottom: 3rem;
 }
-.mb-2 {
-  margin-bottom: 0.5rem;
+.mb-16 {
+  margin-bottom: 4rem;
 }
 .mb-4 {
   margin-bottom: 1rem;
 }
-.mb-6 {
-  margin-bottom: 1.5rem;
-}
-.mt-10 {
-  margin-top: 2.5rem;
-}
-.mt-3 {
-  margin-top: 0.75rem;
+.mt-4 {
+  margin-top: 1rem;
 }
 .flex {
   display: flex;
@@ -575,35 +574,26 @@ video {
 .grid {
   display: grid;
 }
-.h-2 {
-  height: 0.5rem;
+.h-10 {
+  height: 2.5rem;
+}
+.h-12 {
+  height: 3rem;
 }
 .h-24 {
   height: 6rem;
 }
-.h-3 {
-  height: 0.75rem;
-}
-.h-32 {
-  height: 8rem;
-}
 .h-4 {
   height: 1rem;
 }
-.h-5 {
-  height: 1.25rem;
+.h-64 {
+  height: 16rem;
 }
 .h-full {
   height: 100%;
 }
-.h-screen {
-  height: 100vh;
-}
-.w-24 {
-  width: 6rem;
-}
-.w-3 {
-  width: 0.75rem;
+.w-3\/4 {
+  width: 75%;
 }
 .w-32 {
   width: 8rem;
@@ -611,20 +601,11 @@ video {
 .w-4 {
   width: 1rem;
 }
-.w-5 {
-  width: 1.25rem;
-}
-.w-72 {
-  width: 18rem;
-}
-.w-\[43\%\] {
-  width: 43%;
+.w-64 {
+  width: 16rem;
 }
 .w-full {
   width: 100%;
-}
-.max-w-2xl {
-  max-width: 42rem;
 }
 .max-w-5xl {
   max-width: 64rem;
@@ -635,29 +616,23 @@ video {
 .transform {
   transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
 }
+.grid-cols-2 {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
 .grid-cols-3 {
   grid-template-columns: repeat(3, minmax(0, 1fr));
 }
 .flex-col {
   flex-direction: column;
 }
-.items-end {
-  align-items: flex-end;
-}
 .items-center {
   align-items: center;
 }
+.items-baseline {
+  align-items: baseline;
+}
 .justify-center {
   justify-content: center;
-}
-.justify-between {
-  justify-content: space-between;
-}
-.gap-1 {
-  gap: 0.25rem;
-}
-.gap-12 {
-  gap: 3rem;
 }
 .gap-2 {
   gap: 0.5rem;
@@ -665,29 +640,22 @@ video {
 .gap-3 {
   gap: 0.75rem;
 }
+.gap-4 {
+  gap: 1rem;
+}
 .gap-6 {
   gap: 1.5rem;
 }
 .gap-8 {
   gap: 2rem;
 }
+.space-y-4 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-y-reverse: 0;
+  margin-top: calc(1rem * calc(1 - var(--tw-space-y-reverse)));
+  margin-bottom: calc(1rem * var(--tw-space-y-reverse));
+}
 .overflow-hidden {
   overflow: hidden;
-}
-.rounded-2xl {
-  border-radius: 1rem;
-}
-.rounded-\[2rem\] {
-  border-radius: 2rem;
-}
-.rounded-\[3rem\] {
-  border-radius: 3rem;
-}
-.rounded-full {
-  border-radius: 9999px;
-}
-.rounded-sm {
-  border-radius: 0.125rem;
 }
 .border {
   border-width: 1px;
@@ -695,74 +663,73 @@ video {
 .border-2 {
   border-width: 2px;
 }
+.border-x-4 {
+  border-left-width: 4px;
+  border-right-width: 4px;
+}
+.border-y-4 {
+  border-top-width: 4px;
+  border-bottom-width: 4px;
+}
 .border-r {
   border-right-width: 1px;
 }
-.border-amber-500 {
+.border-black {
   --tw-border-opacity: 1;
-  border-color: rgb(245 158 11 / var(--tw-border-opacity, 1));
+  border-color: rgb(0 0 0 / var(--tw-border-opacity, 1));
 }
-.border-stone-100 {
-  --tw-border-opacity: 1;
-  border-color: rgb(245 245 244 / var(--tw-border-opacity, 1));
+.border-black\/10 {
+  border-color: rgb(0 0 0 / 0.1);
 }
-.border-stone-200 {
-  --tw-border-opacity: 1;
-  border-color: rgb(231 229 228 / var(--tw-border-opacity, 1));
-}
-.bg-\[\#FDFBF7\] {
+.bg-black {
   --tw-bg-opacity: 1;
-  background-color: rgb(253 251 247 / var(--tw-bg-opacity, 1));
+  background-color: rgb(0 0 0 / var(--tw-bg-opacity, 1));
 }
-.bg-amber-400 {
-  --tw-bg-opacity: 1;
-  background-color: rgb(251 191 36 / var(--tw-bg-opacity, 1));
+.bg-black\/10 {
+  background-color: rgb(0 0 0 / 0.1);
 }
-.bg-amber-50 {
-  --tw-bg-opacity: 1;
-  background-color: rgb(255 251 235 / var(--tw-bg-opacity, 1));
-}
-.bg-stone-200 {
-  --tw-bg-opacity: 1;
-  background-color: rgb(231 229 228 / var(--tw-bg-opacity, 1));
-}
-.bg-stone-400 {
-  --tw-bg-opacity: 1;
-  background-color: rgb(168 162 158 / var(--tw-bg-opacity, 1));
-}
-.bg-stone-50 {
-  --tw-bg-opacity: 1;
-  background-color: rgb(250 250 249 / var(--tw-bg-opacity, 1));
-}
-.bg-stone-800 {
-  --tw-bg-opacity: 1;
-  background-color: rgb(41 37 36 / var(--tw-bg-opacity, 1));
-}
-.bg-stone-900 {
-  --tw-bg-opacity: 1;
-  background-color: rgb(28 25 23 / var(--tw-bg-opacity, 1));
+.bg-black\/5 {
+  background-color: rgb(0 0 0 / 0.05);
 }
 .bg-white {
   --tw-bg-opacity: 1;
   background-color: rgb(255 255 255 / var(--tw-bg-opacity, 1));
 }
+.p-0 {
+  padding: 0px;
+}
 .p-12 {
   padding: 3rem;
 }
-.p-6 {
-  padding: 1.5rem;
+.p-2 {
+  padding: 0.5rem;
+}
+.p-8 {
+  padding: 2rem;
 }
 .px-12 {
   padding-left: 3rem;
   padding-right: 3rem;
 }
-.px-8 {
-  padding-left: 2rem;
-  padding-right: 2rem;
+.px-24 {
+  padding-left: 6rem;
+  padding-right: 6rem;
 }
-.py-5 {
-  padding-top: 1.25rem;
-  padding-bottom: 1.25rem;
+.px-6 {
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+}
+.py-16 {
+  padding-top: 4rem;
+  padding-bottom: 4rem;
+}
+.py-2 {
+  padding-top: 0.5rem;
+  padding-bottom: 0.5rem;
+}
+.py-8 {
+  padding-top: 2rem;
+  padding-bottom: 2rem;
 }
 .text-center {
   text-align: center;
@@ -771,28 +738,20 @@ video {
   font-size: 1.5rem;
   line-height: 2rem;
 }
-.text-4xl {
-  font-size: 2.25rem;
-  line-height: 2.5rem;
+.text-3xl {
+  font-size: 1.875rem;
+  line-height: 2.25rem;
 }
 .text-5xl {
   font-size: 3rem;
   line-height: 1;
 }
-.text-6xl {
-  font-size: 3.75rem;
+.text-9xl {
+  font-size: 8rem;
   line-height: 1;
 }
-.text-8xl {
-  font-size: 6rem;
-  line-height: 1;
-}
-.text-\[10px\] {
-  font-size: 10px;
-}
-.text-lg {
-  font-size: 1.125rem;
-  line-height: 1.75rem;
+.text-\[12rem\] {
+  font-size: 12rem;
 }
 .text-xl {
   font-size: 1.25rem;
@@ -802,14 +761,11 @@ video {
   font-size: 0.75rem;
   line-height: 1rem;
 }
+.font-black {
+  font-weight: 900;
+}
 .font-bold {
   font-weight: 700;
-}
-.font-medium {
-  font-weight: 500;
-}
-.font-semibold {
-  font-weight: 600;
 }
 .uppercase {
   text-transform: uppercase;
@@ -817,40 +773,23 @@ video {
 .italic {
   font-style: italic;
 }
+.leading-none {
+  line-height: 1;
+}
+.tracking-\[0\.4em\] {
+  letter-spacing: 0.4em;
+}
+.tracking-tighter {
+  letter-spacing: -0.05em;
+}
 .tracking-widest {
   letter-spacing: 0.1em;
 }
-.text-\[\#1C1917\] {
-  --tw-text-opacity: 1;
-  color: rgb(28 25 23 / var(--tw-text-opacity, 1));
+.text-black\/30 {
+  color: rgb(0 0 0 / 0.3);
 }
-.text-amber-400 {
-  --tw-text-opacity: 1;
-  color: rgb(251 191 36 / var(--tw-text-opacity, 1));
-}
-.text-amber-500 {
-  --tw-text-opacity: 1;
-  color: rgb(245 158 11 / var(--tw-text-opacity, 1));
-}
-.text-green-200 {
-  --tw-text-opacity: 1;
-  color: rgb(187 247 208 / var(--tw-text-opacity, 1));
-}
-.text-green-600 {
-  --tw-text-opacity: 1;
-  color: rgb(22 163 74 / var(--tw-text-opacity, 1));
-}
-.text-stone-300 {
-  --tw-text-opacity: 1;
-  color: rgb(214 211 209 / var(--tw-text-opacity, 1));
-}
-.text-stone-400 {
-  --tw-text-opacity: 1;
-  color: rgb(168 162 158 / var(--tw-text-opacity, 1));
-}
-.text-stone-600 {
-  --tw-text-opacity: 1;
-  color: rgb(87 83 78 / var(--tw-text-opacity, 1));
+.text-black\/40 {
+  color: rgb(0 0 0 / 0.4);
 }
 .text-white {
   --tw-text-opacity: 1;
@@ -859,61 +798,27 @@ video {
 .opacity-20 {
   opacity: 0.2;
 }
-.shadow-2xl {
-  --tw-shadow: 0 25px 50px -12px rgb(0 0 0 / 0.25);
-  --tw-shadow-colored: 0 25px 50px -12px var(--tw-shadow-color);
-  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
+.blur-sm {
+  --tw-blur: blur(4px);
+  filter: var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow);
 }
-.shadow-xl {
-  --tw-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
-  --tw-shadow-colored: 0 20px 25px -5px var(--tw-shadow-color), 0 8px 10px -6px var(--tw-shadow-color);
-  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
+.grayscale {
+  --tw-grayscale: grayscale(100%);
+  filter: var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow);
 }
-.shadow-stone-100\/50 {
-  --tw-shadow-color: rgb(245 245 244 / 0.5);
-  --tw-shadow: var(--tw-shadow-colored);
-}
-.shadow-stone-200 {
-  --tw-shadow-color: #e7e5e4;
-  --tw-shadow: var(--tw-shadow-colored);
-}
-.shadow-stone-300 {
-  --tw-shadow-color: #d6d3d1;
-  --tw-shadow: var(--tw-shadow-colored);
-}
-.transition-all {
-  transition-property: all;
-  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
-  transition-duration: 150ms;
+.filter {
+  filter: var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow);
 }
 .transition-colors {
   transition-property: color, background-color, border-color, text-decoration-color, fill, stroke;
   transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
   transition-duration: 150ms;
 }
+.duration-300 {
+  transition-duration: 300ms;
+}
 .ease-in-out {
   transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
-}
-.last\:border-0:last-child {
-  border-width: 0px;
-}
-.hover\:scale-\[1\.02\]:hover {
-  --tw-scale-x: 1.02;
-  --tw-scale-y: 1.02;
-  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
-}
-.hover\:bg-stone-50:hover {
-  --tw-bg-opacity: 1;
-  background-color: rgb(250 250 249 / var(--tw-bg-opacity, 1));
-}
-.hover\:text-stone-900:hover {
-  --tw-text-opacity: 1;
-  color: rgb(28 25 23 / var(--tw-text-opacity, 1));
-}
-.active\:scale-95:active {
-  --tw-scale-x: .95;
-  --tw-scale-y: .95;
-  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
 }* {
       -ms-overflow-style: none !important;
       scrollbar-width: none !important;
@@ -924,95 +829,98 @@ video {
       width: 0 !important;
       height: 0 !important;
     }
-  </style></head>
-<body class="bg-[#FDFBF7] font-ui h-screen overflow-hidden flex items-center justify-center text-[#1C1917]" vid="8">
+  </style><link rel="stylesheet" href="../variant-pages.css?v=2">
+<script defer src="../variant-entry.js" data-route="complete"></script>
+</head>
+<body class="bg-white font-ui overflow-hidden m-0 p-0" style="width: 1440px; height: 1024px;" vid="8">
 
 
-    <div class="absolute inset-0 pointer-events-none overflow-hidden" vid="9">
-        <div class="absolute top-[10%] left-[15%] w-4 h-4 bg-amber-400 rounded-full confetti-slow opacity-20" vid="10"></div>
-        <div class="absolute top-[30%] right-[20%] w-3 h-3 bg-stone-400 rounded-sm confetti-slow opacity-20" style="animation-delay: 1.5s" vid="11"></div>
-        <div class="absolute top-[60%] left-[25%] w-5 h-5 border-2 border-amber-500 rounded-full confetti-slow opacity-20" style="animation-delay: 0.5s" vid="12"></div>
+    <div class="absolute inset-0 z-0 opacity-20 filter blur-sm" vid="9">
+        <div class="w-full h-full flex" vid="10">
+            <div class="w-64 h-full border-r border-black p-8" vid="11">
+                <div class="h-12 w-32 bg-black mb-12" vid="12"></div>
+                <div class="space-y-4" vid="13">
+                    <div class="h-10 w-full bg-black/10" vid="14"></div>
+                    <div class="h-10 w-full bg-black/10" vid="15"></div>
+                </div>
+            </div>
+            <div class="flex-1 p-12" vid="16">
+                <div class="h-24 w-3/4 bg-black/10 mb-12" vid="17"></div>
+                <div class="grid grid-cols-2 gap-8" vid="18">
+                    <div class="h-64 bg-black/5 border border-black" vid="19"></div>
+                    <div class="h-64 bg-black/5 border border-black" vid="20"></div>
+                </div>
+            </div>
+        </div>
     </div>
 
 
-    <div class="max-w-5xl w-full flex flex-col items-center px-12 relative" vid="13">
+    <div class="absolute inset-0 z-50 bg-white flex flex-col items-center justify-center overflow-hidden" vid="21">
 
 
-        <div class="text-center mb-12" vid="14">
-            <div class="flex justify-center mb-6 gap-8 items-center" vid="15">
-                <div class="relative animate-float" style="animation-delay: 0.2s" vid="16">
-                    <div class="w-24 h-24 bg-amber-50 rounded-full flex items-center justify-center text-amber-500" vid="17">
-                        <i class="ph-fill ph-trophy text-5xl" vid="18"></i>
-                    </div>
-                </div>
-                <div class="relative animate-float" vid="19">
-                    <div class="w-32 h-32 bg-stone-900 rounded-full flex items-center justify-center text-white shadow-2xl shadow-stone-300" vid="20">
-                        <i class="ph-fill ph-fire text-6xl text-amber-400" vid="21"></i>
-                    </div>
-                </div>
-                <div class="relative animate-float" style="animation-delay: 0.4s" vid="22">
-                    <div class="w-24 h-24 bg-amber-50 rounded-full flex items-center justify-center text-amber-500" vid="23">
-                        <i class="ph-fill ph-medal text-5xl" vid="24"></i>
-                    </div>
-                </div>
-            </div>
+        <div class="confetti-shape shape-1" vid="22"></div>
+        <div class="confetti-shape shape-2" vid="23"></div>
+        <div class="confetti-shape shape-3" vid="24"></div>
+        <div class="confetti-shape shape-4" vid="25"></div>
+        <div class="confetti-shape shape-5" vid="26"></div>
+        <div class="confetti-shape shape-6" vid="27"></div>
 
-            <h1 class="text-8xl font-spanish-serif italic mb-4" vid="25">¡Muy bien!</h1>
-            <p class="text-xl text-stone-400 font-medium" vid="26">你今天的表现非常出色，继续保持！</p>
-        </div>
+        <div class="relative z-10 flex flex-col items-center max-w-5xl w-full px-12 text-center" vid="28">
 
 
-        <div class="w-full bg-white border border-stone-100 rounded-[3rem] p-12 shadow-xl shadow-stone-100/50 mb-12 flex gap-12 items-center" vid="27">
-
-            <div class="flex-1 grid grid-cols-3 gap-8" vid="28">
-                <div class="text-center border-r border-stone-100 last:border-0" vid="29">
-                    <p class="text-stone-400 text-xs font-bold uppercase tracking-widest mb-2" vid="30">本次新词</p>
-                    <p class="text-4xl font-bold" vid="31">25 <span class="text-stone-300 text-lg" vid="32">词</span></p>
-                </div>
-                <div class="text-center border-r border-stone-100 last:border-0" vid="33">
-                    <p class="text-stone-400 text-xs font-bold uppercase tracking-widest mb-2" vid="34">复习词汇</p>
-                    <p class="text-4xl font-bold" vid="35">18 <span class="text-stone-300 text-lg" vid="36">词</span></p>
-                </div>
-                <div class="text-center border-r border-stone-100 last:border-0" vid="37">
-                    <p class="text-stone-400 text-xs font-bold uppercase tracking-widest mb-2" vid="38">正确率</p>
-                    <p class="text-4xl font-bold text-green-600" vid="39">94 <span class="text-green-200 text-lg" vid="40">%</span></p>
-                </div>
+            <div class="flex items-center gap-3 mb-12 border-2 border-coral px-6 py-2" vid="29">
+                <i class="ph-fill ph-fire text-coral text-2xl" vid="30"></i>
+                <span class="text-xl font-black tracking-widest uppercase" vid="31">12-DAY STREAK</span>
             </div>
 
 
-            <div class="w-72 bg-stone-50 rounded-[2rem] p-6 border border-stone-100" vid="41">
-                <div class="flex items-center justify-between mb-4" vid="42">
-                    <span class="text-xs font-bold uppercase tracking-widest text-stone-400" vid="43">连续打卡</span>
-                    <i class="ph-fill ph-fire text-amber-500" vid="44"></i>
+            <h1 class="text-[12rem] font-spanish-serif italic font-black leading-none tracking-tighter mb-16" vid="32">
+                ¡Meta cumplida!
+            </h1>
+
+
+            <div class="grid grid-cols-3 w-full border-y-4 border-black py-16 mb-16" vid="33">
+                <div class="flex flex-col items-center" vid="34">
+                    <div class="flex items-baseline gap-2" vid="35">
+                        <span class="text-9xl font-black tracking-tighter" vid="36">25</span>
+                        <div class="w-4 h-4 bg-coral mb-4" vid="37"></div>
+                    </div>
+                    <p class="text-xs font-black uppercase tracking-[0.4em] text-black/40 mt-4" vid="38">NEW WORDS LEARNED</p>
                 </div>
-                <div class="flex items-end gap-1 mb-4" vid="45">
-                    <span class="text-4xl font-bold" vid="46">13</span>
-                    <span class="text-stone-400 font-medium mb-1" vid="47">/ 30 天</span>
+
+                <div class="flex flex-col items-center border-x-4 border-black/10" vid="39">
+                    <div class="flex items-baseline gap-2" vid="40">
+                        <span class="text-9xl font-black tracking-tighter" vid="41">18</span>
+                    </div>
+                    <p class="text-xs font-black uppercase tracking-[0.4em] text-black/40 mt-4" vid="42">REVIEWS COMPLETED</p>
                 </div>
-                <div class="h-2 bg-stone-200 rounded-full overflow-hidden" vid="48">
-                    <div class="h-full bg-stone-900 w-[43%] rounded-full" vid="49"></div>
+
+                <div class="flex flex-col items-center" vid="43">
+                    <div class="flex items-center gap-4" vid="44">
+                        <span class="text-9xl font-black tracking-tighter text-coral" vid="45">100</span>
+                        <span class="text-5xl font-black text-coral" vid="46">%</span>
+                    </div>
+                    <p class="text-xs font-black uppercase tracking-[0.4em] text-black/40 mt-4" vid="47">DAILY GOAL REACHED</p>
                 </div>
-                <p class="text-[10px] text-stone-400 mt-3 font-semibold text-center" vid="50">距离下一个里程碑奖励还差 7 天</p>
             </div>
+
+
+            <div class="flex flex-col items-center gap-6" vid="48">
+                <button class="bg-black text-white px-24 py-8 text-3xl font-black uppercase tracking-widest hover:bg-coral transition-colors duration-300 flex items-center gap-4" vid="49">
+                    <span vid="50">继续</span>
+                    <i class="ph-bold ph-arrow-right" vid="51"></i>
+                </button>
+                <p class="text-xs font-bold text-black/30 tracking-widest uppercase" vid="52">ESC TO CLOSE</p>
+            </div>
+
         </div>
 
 
-        <div class="flex gap-6 w-full max-w-2xl" vid="51">
-            <button class="flex-1 px-8 py-5 bg-stone-800 text-white rounded-2xl font-bold shadow-xl shadow-stone-200 hover:scale-[1.02] active:scale-95 transition-all text-xl flex items-center justify-center gap-3" vid="52">
-                <i class="ph-bold ph-arrow-counter-clockwise text-2xl" vid="53"></i>
-                再来一轮
-            </button>
-            <button class="flex-1 px-8 py-5 bg-white border border-stone-200 text-stone-600 rounded-2xl font-bold hover:bg-stone-50 transition-all text-xl flex items-center justify-center gap-3" vid="54">
-                <i class="ph-bold ph-share-network text-2xl" vid="55"></i>
-                分享成绩
-            </button>
+        <div class="absolute bottom-12 right-12 flex items-center gap-3 grayscale opacity-20" vid="53">
+            <span class="p-2 bg-black text-white" vid="54"><i class="ph-bold ph-translate text-xl" vid="55"></i></span>
+            <span class="font-black tracking-tighter text-2xl" vid="56">¡HOLA!</span>
         </div>
-
-
-        <a href="#" class="mt-10 text-stone-400 font-bold hover:text-stone-900 transition-colors flex items-center gap-2" vid="56">
-            返回学习总览
-            <i class="ph-bold ph-arrow-right" vid="57"></i>
-        </a>
     </div>
+
 
 </body></html>

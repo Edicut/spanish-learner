@@ -1,20 +1,38 @@
-<html vid="0"><head vid="1">
+<html lang="zh-CN" vid="0"><head vid="1">
     <meta charset="UTF-8" vid="2">
     <meta name="viewport" content="width=device-width, initial-scale=1.0" vid="3">
-    <title vid="4">¡Hola! 听力练习 - Audio Player</title>
+    <title vid="4">¡Hola! 西班牙语学习助手 - 听力练习</title>
 
     <link rel="stylesheet" href="icons/icons.css">
     <style vid="7">
         @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700;1,900&family=Inter:wght@300;400;500;600;700;800&display=swap');
+
         ::-webkit-scrollbar { width: 6px; }
         ::-webkit-scrollbar-track { background: transparent; }
-        ::-webkit-scrollbar-thumb { background: #1F2A44; border-radius: 0; }
+        ::-webkit-scrollbar-thumb { background: #000; border-radius: 0; }
+
         .font-spanish-serif { font-family: 'Playfair Display', serif; }
         .font-ui { font-family: 'Inter', sans-serif; }
+
+        .waveform-bar {
+            transition: height 0.3s ease;
+        }
+
         .focus-ring { outline: none; }
-        .focus-ring:focus-visible { ring: 2px solid #E8762C; ring-offset: 2px; }
-        :root { --ink-navy: #1F2A44; --warm-cream: #FBF5EA; --burnt-orange: #E8762C; }
-        .waveform-bar { transition: height 0.2s ease; }
+        .focus-ring:focus-visible { ring: 2px solid #FF4D4D; ring-offset: 2px; }
+
+        .transcript-reveal {
+            transition: all 0.2s ease-in-out;
+        }
+
+        .active-line {
+            background-color: #000;
+            color: #FFF;
+        }
+
+        :root {
+            --coral: #FF4D4D;
+        }
     </style>
 
   <style type="text/css">
@@ -519,38 +537,38 @@ video {
   margin-left: auto;
   margin-right: auto;
 }
-.mb-10 {
-  margin-bottom: 2.5rem;
-}
 .mb-12 {
   margin-bottom: 3rem;
 }
-.mb-16 {
-  margin-bottom: 4rem;
-}
-.mb-2 {
-  margin-bottom: 0.5rem;
+.mb-3 {
+  margin-bottom: 0.75rem;
 }
 .mb-4 {
   margin-bottom: 1rem;
 }
-.mb-8 {
-  margin-bottom: 2rem;
-}
-.mr-2 {
-  margin-right: 0.5rem;
-}
-.mt-1\.5 {
-  margin-top: 0.375rem;
-}
 .mt-3 {
   margin-top: 0.75rem;
+}
+.mt-4 {
+  margin-top: 1rem;
 }
 .flex {
   display: flex;
 }
-.h-2 {
-  height: 0.5rem;
+.h-1\.5 {
+  height: 0.375rem;
+}
+.h-10 {
+  height: 2.5rem;
+}
+.h-12 {
+  height: 3rem;
+}
+.h-14 {
+  height: 3.5rem;
+}
+.h-16 {
+  height: 4rem;
 }
 .h-20 {
   height: 5rem;
@@ -558,44 +576,14 @@ video {
 .h-24 {
   height: 6rem;
 }
-.h-8 {
-  height: 2rem;
+.h-28 {
+  height: 7rem;
 }
-.h-\[100\%\] {
-  height: 100%;
+.h-32 {
+  height: 8rem;
 }
-.h-\[15\%\] {
-  height: 15%;
-}
-.h-\[20\%\] {
-  height: 20%;
-}
-.h-\[30\%\] {
-  height: 30%;
-}
-.h-\[40\%\] {
-  height: 40%;
-}
-.h-\[45\%\] {
-  height: 45%;
-}
-.h-\[50\%\] {
-  height: 50%;
-}
-.h-\[60\%\] {
-  height: 60%;
-}
-.h-\[70\%\] {
-  height: 70%;
-}
-.h-\[80\%\] {
-  height: 80%;
-}
-.h-\[85\%\] {
-  height: 85%;
-}
-.h-\[90\%\] {
-  height: 90%;
+.h-4 {
+  height: 1rem;
 }
 .h-full {
   height: 100%;
@@ -603,20 +591,26 @@ video {
 .h-screen {
   height: 100vh;
 }
-.w-1\.5 {
-  width: 0.375rem;
+.w-10 {
+  width: 2.5rem;
 }
-.w-12 {
-  width: 3rem;
+.w-2 {
+  width: 0.5rem;
 }
 .w-24 {
   width: 6rem;
 }
+.w-28 {
+  width: 7rem;
+}
 .w-64 {
   width: 16rem;
 }
-.w-8 {
-  width: 2rem;
+.w-\[45\%\] {
+  width: 45%;
+}
+.w-\[450px\] {
+  width: 450px;
 }
 .w-full {
   width: 100%;
@@ -624,8 +618,8 @@ video {
 .min-w-0 {
   min-width: 0px;
 }
-.max-w-5xl {
-  max-width: 64rem;
+.max-w-2xl {
+  max-width: 42rem;
 }
 .flex-1 {
   flex: 1 1 0%;
@@ -633,17 +627,18 @@ video {
 .shrink-0 {
   flex-shrink: 0;
 }
+.translate-x-1 {
+  --tw-translate-x: 0.25rem;
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
+}
 .cursor-pointer {
   cursor: pointer;
-}
-.list-none {
-  list-style-type: none;
 }
 .flex-col {
   flex-direction: column;
 }
-.items-start {
-  align-items: flex-start;
+.items-end {
+  align-items: flex-end;
 }
 .items-center {
   align-items: center;
@@ -654,8 +649,8 @@ video {
 .justify-between {
   justify-content: space-between;
 }
-.gap-1 {
-  gap: 0.25rem;
+.gap-1\.5 {
+  gap: 0.375rem;
 }
 .gap-2 {
   gap: 0.5rem;
@@ -676,11 +671,6 @@ video {
   --tw-space-y-reverse: 0;
   margin-top: calc(0.25rem * calc(1 - var(--tw-space-y-reverse)));
   margin-bottom: calc(0.25rem * var(--tw-space-y-reverse));
-}
-.space-y-4 > :not([hidden]) ~ :not([hidden]) {
-  --tw-space-y-reverse: 0;
-  margin-top: calc(1rem * calc(1 - var(--tw-space-y-reverse)));
-  margin-bottom: calc(1rem * var(--tw-space-y-reverse));
 }
 .space-y-6 > :not([hidden]) ~ :not([hidden]) {
   --tw-space-y-reverse: 0;
@@ -717,31 +707,41 @@ video {
 .border-t-2 {
   border-top-width: 2px;
 }
-.border-\[\#1F2A44\] {
+.border-t-4 {
+  border-top-width: 4px;
+}
+.border-black {
   --tw-border-opacity: 1;
-  border-color: rgb(31 42 68 / var(--tw-border-opacity, 1));
+  border-color: rgb(0 0 0 / var(--tw-border-opacity, 1));
 }
-.border-\[\#E8762C\] {
+.border-white {
   --tw-border-opacity: 1;
-  border-color: rgb(232 118 44 / var(--tw-border-opacity, 1));
+  border-color: rgb(255 255 255 / var(--tw-border-opacity, 1));
 }
-.border-transparent {
-  border-color: transparent;
-}
-.bg-\[\#1F2A44\] {
+.bg-\[\#F8F8F8\] {
   --tw-bg-opacity: 1;
-  background-color: rgb(31 42 68 / var(--tw-bg-opacity, 1));
+  background-color: rgb(248 248 248 / var(--tw-bg-opacity, 1));
 }
-.bg-\[\#E8762C\] {
+.bg-\[\#FF4D4D\] {
   --tw-bg-opacity: 1;
-  background-color: rgb(232 118 44 / var(--tw-bg-opacity, 1));
+  background-color: rgb(255 77 77 / var(--tw-bg-opacity, 1));
 }
-.bg-\[\#FBF5EA\] {
+.bg-black {
   --tw-bg-opacity: 1;
-  background-color: rgb(251 245 234 / var(--tw-bg-opacity, 1));
+  background-color: rgb(0 0 0 / var(--tw-bg-opacity, 1));
+}
+.bg-white {
+  --tw-bg-opacity: 1;
+  background-color: rgb(255 255 255 / var(--tw-bg-opacity, 1));
+}
+.bg-white\/20 {
+  background-color: rgb(255 255 255 / 0.2);
 }
 .p-1\.5 {
   padding: 0.375rem;
+}
+.p-10 {
+  padding: 2.5rem;
 }
 .p-12 {
   padding: 3rem;
@@ -756,10 +756,6 @@ video {
   padding-left: 0.375rem;
   padding-right: 0.375rem;
 }
-.px-10 {
-  padding-left: 2.5rem;
-  padding-right: 2.5rem;
-}
 .px-3 {
   padding-left: 0.75rem;
   padding-right: 0.75rem;
@@ -767,10 +763,6 @@ video {
 .px-4 {
   padding-left: 1rem;
   padding-right: 1rem;
-}
-.px-6 {
-  padding-left: 1.5rem;
-  padding-right: 1.5rem;
 }
 .px-8 {
   padding-left: 2rem;
@@ -783,14 +775,6 @@ video {
 .py-1 {
   padding-top: 0.25rem;
   padding-bottom: 0.25rem;
-}
-.py-12 {
-  padding-top: 3rem;
-  padding-bottom: 3rem;
-}
-.py-2 {
-  padding-top: 0.5rem;
-  padding-bottom: 0.5rem;
 }
 .py-3 {
   padding-top: 0.75rem;
@@ -823,9 +807,9 @@ video {
   font-size: 1.5rem;
   line-height: 2rem;
 }
-.text-4xl {
-  font-size: 2.25rem;
-  line-height: 2.5rem;
+.text-5xl {
+  font-size: 3rem;
+  line-height: 1;
 }
 .text-6xl {
   font-size: 3.75rem;
@@ -856,17 +840,14 @@ video {
 .font-bold {
   font-weight: 700;
 }
-.font-medium {
-  font-weight: 500;
-}
 .uppercase {
   text-transform: uppercase;
 }
 .italic {
   font-style: italic;
 }
-.leading-relaxed {
-  line-height: 1.625;
+.leading-tight {
+  line-height: 1.25;
 }
 .tracking-\[0\.2em\] {
   letter-spacing: 0.2em;
@@ -874,47 +855,29 @@ video {
 .tracking-\[0\.3em\] {
   letter-spacing: 0.3em;
 }
-.tracking-\[0\.4em\] {
-  letter-spacing: 0.4em;
-}
-.tracking-tight {
-  letter-spacing: -0.025em;
-}
 .tracking-tighter {
   letter-spacing: -0.05em;
 }
 .tracking-widest {
   letter-spacing: 0.1em;
 }
-.text-\[\#1F2A44\] {
+.text-\[\#FF4D4D\] {
   --tw-text-opacity: 1;
-  color: rgb(31 42 68 / var(--tw-text-opacity, 1));
+  color: rgb(255 77 77 / var(--tw-text-opacity, 1));
 }
-.text-\[\#1F2A44\]\/30 {
-  color: rgb(31 42 68 / 0.3);
-}
-.text-\[\#1F2A44\]\/40 {
-  color: rgb(31 42 68 / 0.4);
-}
-.text-\[\#1F2A44\]\/60 {
-  color: rgb(31 42 68 / 0.6);
-}
-.text-\[\#1F2A44\]\/70 {
-  color: rgb(31 42 68 / 0.7);
-}
-.text-\[\#E8762C\] {
+.text-black {
   --tw-text-opacity: 1;
-  color: rgb(232 118 44 / var(--tw-text-opacity, 1));
+  color: rgb(0 0 0 / var(--tw-text-opacity, 1));
 }
-.text-\[\#FBF5EA\] {
+.text-black\/30 {
+  color: rgb(0 0 0 / 0.3);
+}
+.text-black\/40 {
+  color: rgb(0 0 0 / 0.4);
+}
+.text-white {
   --tw-text-opacity: 1;
-  color: rgb(251 245 234 / var(--tw-text-opacity, 1));
-}
-.opacity-0 {
-  opacity: 0;
-}
-.opacity-20 {
-  opacity: 0.2;
+  color: rgb(255 255 255 / var(--tw-text-opacity, 1));
 }
 .opacity-30 {
   opacity: 0.3;
@@ -922,20 +885,15 @@ video {
 .opacity-40 {
   opacity: 0.4;
 }
-.opacity-50 {
-  opacity: 0.5;
+.opacity-60 {
+  opacity: 0.6;
 }
 .opacity-80 {
   opacity: 0.8;
 }
-.shadow-\[4px_4px_0_0_\#1F2A44\] {
-  --tw-shadow: 4px 4px 0 0 #1F2A44;
-  --tw-shadow-colored: 4px 4px 0 0 var(--tw-shadow-color);
-  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
-}
-.shadow-\[8px_8px_0_0_\#E8762C\] {
-  --tw-shadow: 8px 8px 0 0 #E8762C;
-  --tw-shadow-colored: 8px 8px 0 0 var(--tw-shadow-color);
+.shadow-\[8px_8px_0px_0px_rgba\(0\2c 0\2c 0\2c 1\)\] {
+  --tw-shadow: 8px 8px 0px 0px rgba(0,0,0,1);
+  --tw-shadow-colored: 8px 8px 0px 0px var(--tw-shadow-color);
   box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
 }
 .outline {
@@ -961,42 +919,37 @@ video {
   transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
   transition-duration: 150ms;
 }
-.transition-opacity {
-  transition-property: opacity;
-  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
-  transition-duration: 150ms;
-}
-.transition-transform {
-  transition-property: transform;
-  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
-  transition-duration: 150ms;
-}
-.hover\:border-\[\#E8762C\]:hover {
+.hover\:border-\[\#FF4D4D\]:hover {
   --tw-border-opacity: 1;
-  border-color: rgb(232 118 44 / var(--tw-border-opacity, 1));
+  border-color: rgb(255 77 77 / var(--tw-border-opacity, 1));
 }
-.hover\:bg-\[\#1F2A44\]:hover {
+.hover\:bg-\[\#FF4D4D\]:hover {
   --tw-bg-opacity: 1;
-  background-color: rgb(31 42 68 / var(--tw-bg-opacity, 1));
+  background-color: rgb(255 77 77 / var(--tw-bg-opacity, 1));
 }
-.hover\:bg-\[\#1F2A44\]\/5:hover {
-  background-color: rgb(31 42 68 / 0.05);
+.hover\:bg-black:hover {
+  --tw-bg-opacity: 1;
+  background-color: rgb(0 0 0 / var(--tw-bg-opacity, 1));
 }
-.hover\:text-\[\#E8762C\]:hover {
+.hover\:text-white:hover {
   --tw-text-opacity: 1;
-  color: rgb(232 118 44 / var(--tw-text-opacity, 1));
+  color: rgb(255 255 255 / var(--tw-text-opacity, 1));
 }
-.hover\:text-\[\#FBF5EA\]:hover {
-  --tw-text-opacity: 1;
-  color: rgb(251 245 234 / var(--tw-text-opacity, 1));
+.hover\:opacity-100:hover {
+  opacity: 1;
 }
-.group:hover .group-hover\:scale-110 {
-  --tw-scale-x: 1.1;
-  --tw-scale-y: 1.1;
+.active\:translate-x-1:active {
+  --tw-translate-x: 0.25rem;
   transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
 }
-.group:hover .group-hover\:opacity-100 {
-  opacity: 1;
+.active\:translate-y-1:active {
+  --tw-translate-y: 0.25rem;
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
+}
+.active\:shadow-none:active {
+  --tw-shadow: 0 0 #0000;
+  --tw-shadow-colored: 0 0 #0000;
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
 }* {
       -ms-overflow-style: none !important;
       scrollbar-width: none !important;
@@ -1007,236 +960,202 @@ video {
       width: 0 !important;
       height: 0 !important;
     }
-  </style></head>
-<body class="bg-[#FBF5EA] font-ui overflow-hidden" vid="8">
+  </style><link rel="stylesheet" href="../variant-pages.css?v=2">
+<script defer src="../variant-entry.js" data-route="listening"></script>
+</head>
+<body class="bg-white font-ui overflow-hidden" vid="8">
 
-    <div id="main-view" class="w-full h-screen flex bg-[#FBF5EA] text-[#1F2A44]" vid="9">
+    <div id="main-view" class="w-full h-screen flex bg-white text-black" vid="9">
 
-
-        <nav id="sidebar" class="w-64 h-full flex flex-col border-r border-[#1F2A44] bg-[#FBF5EA] z-10 shrink-0" vid="10">
+        <nav id="sidebar" class="w-64 h-full flex flex-col border-r border-black bg-white z-10 shrink-0" vid="10">
             <div class="p-8 pb-4" vid="11">
                 <h1 class="text-2xl font-black tracking-tighter flex items-center gap-2" vid="12">
-                    <span class="p-1.5 bg-[#1F2A44] text-[#FBF5EA] rounded-none" vid="13"><i class="ph-bold ph-translate" vid="14"></i></span>
-                    <span vid="15">¡HOLA!</span>
+                    <span class="p-1.5 bg-black text-white rounded-none" vid="13"><i class="ph-bold ph-translate" vid="14"></i></span>
+                    <span id="brand-text" vid="15">¡HOLA!</span>
                 </h1>
-                <p class="text-[10px] uppercase tracking-[0.2em] text-[#1F2A44]/40 mt-3 font-bold" vid="16">ESTUDIO DE ESPAÑOL</p>
+                <p class="text-[10px] uppercase tracking-[0.2em] text-black/40 mt-3 font-bold" vid="16">ESTUDIO DE ESPAÑOL</p>
             </div>
 
             <div class="flex-1 px-4 py-8 space-y-1" vid="17">
-                <a href="#" class="flex items-center gap-3 px-4 py-3 text-[#1F2A44] hover:bg-[#1F2A44] hover:text-[#FBF5EA] transition-all font-bold group" vid="18">
+                <a href="#" class="flex items-center gap-3 px-4 py-3 text-black hover:bg-black hover:text-white font-bold transition-all" vid="18">
                     <i class="ph-bold ph-house-line text-lg" vid="19"></i>
                     <span vid="20">学习总览</span>
                 </a>
-                <a href="#" class="flex items-center justify-between px-4 py-3 text-[#1F2A44] hover:bg-[#1F2A44] hover:text-[#FBF5EA] transition-all font-bold group" vid="21">
+                <a href="#" class="flex items-center justify-between px-4 py-3 text-black hover:bg-black hover:text-white transition-all font-bold group" vid="21">
                     <div class="flex items-center gap-3" vid="22">
                         <i class="ph-bold ph-plus-square text-lg" vid="23"></i>
                         <span vid="24">学习新词</span>
                     </div>
-                    <span class="bg-[#E8762C] text-[#FBF5EA] text-[10px] font-black px-1.5 py-0.5" vid="25">25</span>
+                    <span class="bg-[#FF4D4D] text-white text-[10px] font-black px-1.5 py-0.5" vid="25">25</span>
+                </a>
+                <a href="#" class="flex items-center gap-3 px-4 py-3 text-black hover:bg-black hover:text-white transition-all font-bold group" vid="26">
+                    <i class="ph-bold ph-clock-counter-clockwise text-lg" vid="27"></i>
+                    <span vid="28">间隔复习</span>
                 </a>
 
-                <div class="pt-8 pb-2 px-4" vid="26">
-                    <span class="text-[10px] uppercase tracking-widest text-[#1F2A44]/30 font-black" vid="27">SKILLS</span>
+                <div class="pt-8 pb-2 px-4" vid="29">
+                    <span class="text-[10px] uppercase tracking-widest text-black/30 font-black" vid="30">SKILLS</span>
                 </div>
 
-                <a href="#" class="flex items-center gap-3 px-4 py-3 bg-[#1F2A44] text-[#FBF5EA] font-bold transition-all" vid="28">
-                    <i class="ph-bold ph-headphones text-lg" vid="29"></i>
-                    <span vid="30">听力练习</span>
+                <a href="#" class="flex items-center gap-3 px-4 py-3 bg-black text-white font-bold transition-all" vid="31">
+                    <i class="ph-bold ph-headphones text-lg" vid="32"></i>
+                    <span vid="33">听力练习</span>
                 </a>
-                <a href="#" class="flex items-center gap-3 px-4 py-3 text-[#1F2A44] hover:bg-[#1F2A44] hover:text-[#FBF5EA] transition-all font-bold group" vid="31">
-                    <i class="ph-bold ph-microphone text-lg" vid="32"></i>
-                    <span vid="33">口语练习</span>
+                <a href="#" class="flex items-center gap-3 px-4 py-3 text-black hover:bg-black hover:text-white transition-all font-bold group" vid="34">
+                    <i class="ph-bold ph-microphone text-lg" vid="35"></i>
+                    <span vid="36">口语练习</span>
+                </a>
+                <a href="#" class="flex items-center gap-3 px-4 py-3 text-black hover:bg-black hover:text-white transition-all font-bold group" vid="37">
+                    <i class="ph-bold ph-chat-centered-text text-lg" vid="38"></i>
+                    <span vid="39">句子练习</span>
+                </a>
+                <a href="#" class="flex items-center gap-3 px-4 py-3 text-black hover:bg-black hover:text-white transition-all font-bold group" vid="40">
+                    <i class="ph-bold ph-text-aa text-lg" vid="41"></i>
+                    <span vid="42">语法课堂</span>
                 </a>
             </div>
 
-            <div class="px-4 py-6 border-t border-[#1F2A44] space-y-1" vid="34">
-                <a href="#" class="flex items-center gap-3 px-4 py-3 text-[#1F2A44] hover:bg-[#1F2A44] hover:text-[#FBF5EA] transition-all font-bold group" vid="35">
-                    <i class="ph-bold ph-books text-lg" vid="36"></i>
-                    <span vid="37">词库</span>
+            <div class="px-4 py-6 border-t border-black space-y-1" vid="43">
+                <a href="#" class="flex items-center gap-3 px-4 py-3 text-black hover:bg-black hover:text-white transition-all font-bold group" vid="44">
+                    <i class="ph-bold ph-books text-lg" vid="45"></i>
+                    <span vid="46">词库</span>
                 </a>
-                <a href="#" class="flex items-center gap-3 px-4 py-3 text-[#1F2A44] hover:bg-[#1F2A44] hover:text-[#FBF5EA] transition-all font-bold group" vid="38">
-                    <i class="ph-bold ph-gear text-lg" vid="39"></i>
-                    <span vid="40">设置</span>
+                <a href="#" class="flex items-center gap-3 px-4 py-3 text-black hover:bg-black hover:text-white transition-all font-bold group" vid="47">
+                    <i class="ph-bold ph-gear text-lg" vid="48"></i>
+                    <span vid="49">设置</span>
                 </a>
             </div>
         </nav>
 
-        <main class="flex-1 flex flex-col min-w-0" vid="41">
-
-            <header class="h-20 px-8 border-b border-[#1F2A44] flex items-center justify-between shrink-0 bg-[#FBF5EA]" vid="42">
-                <div class="flex items-center gap-4" vid="43">
-                    <button class="w-8 h-8 flex items-center justify-center border-2 border-[#1F2A44] hover:bg-[#1F2A44] hover:text-[#FBF5EA] transition-all" vid="44">
-                        <i class="ph-bold ph-caret-left" vid="45"></i>
-                    </button>
-                    <h2 class="text-xs font-black text-[#1F2A44] uppercase tracking-[0.3em]" vid="46">听力练习 / AUDITION PRACTICE</h2>
+        <main class="flex-1 flex flex-col min-w-0 bg-white" vid="50">
+            <header class="h-20 px-8 border-b border-black flex items-center justify-between shrink-0" vid="51">
+                <div class="flex items-center gap-4" vid="52">
+                    <a href="#" class="w-10 h-10 border-2 border-black flex items-center justify-center hover:bg-black hover:text-white transition-all" vid="53">
+                        <i class="ph-bold ph-arrow-left" vid="54"></i>
+                    </a>
+                    <h2 id="page-title" class="text-xs font-black text-black uppercase tracking-[0.3em]" vid="55">听力练习 / LISTENING PRACTICE</h2>
                 </div>
-                <div class="flex items-center gap-6" vid="47">
-                    <div class="flex items-center gap-2 bg-[#FBF5EA] text-[#1F2A44] border-2 border-[#E8762C] px-3 py-1" vid="48">
-                        <i class="ph-fill ph-fire text-[#E8762C]" vid="49"></i>
-                        <span class="text-xs font-black" vid="50">12 DAYS</span>
+                <div class="flex items-center gap-6" vid="56">
+                    <div id="lesson-info" class="text-right" vid="57">
+                        <p class="text-[10px] font-black opacity-40 uppercase tracking-widest" vid="58">CURRENT LESSON</p>
+                        <p class="text-sm font-black" vid="59">A2: Una Mañana en Madrid</p>
                     </div>
+                    <div class="w-10 h-10 bg-black flex items-center justify-center text-white text-xs font-black" vid="60">Y</div>
                 </div>
             </header>
 
-
-            <div class="flex-1 overflow-y-auto" vid="51">
-                <div class="max-w-5xl mx-auto px-8 py-12" vid="52">
-
-
-                    <section class="mb-16" vid="53">
-                        <div class="flex flex-col items-center text-center mb-10" vid="54">
-                            <span class="text-[10px] font-black uppercase tracking-[0.4em] text-[#E8762C] mb-4" vid="55">LEVEL A2 • LESSON 04</span>
-                            <h3 class="text-6xl font-spanish-serif italic font-black text-[#1F2A44] mb-2 tracking-tight" vid="56">Un encuentro en el café</h3>
-                            <p class="text-[#1F2A44]/60 font-bold uppercase tracking-widest text-xs" vid="57">咖啡馆的偶遇</p>
+            <div class="flex-1 flex overflow-hidden" vid="61">
+                <div class="flex-1 flex flex-col border-r border-black" vid="62">
+                    <div class="flex-1 flex flex-col items-center justify-center p-12 bg-[#F8F8F8]" vid="63">
+                        <div class="mb-12 text-center" vid="64">
+                            <span class="text-6xl font-spanish-serif italic font-black" vid="65">¿Cómo estás?</span>
+                            <div class="h-1.5 w-24 bg-[#FF4D4D] mx-auto mt-4" vid="66"></div>
                         </div>
 
-
-                        <div class="border-4 border-[#1F2A44] bg-[#FBF5EA] p-12" vid="58">
-                            <div class="flex items-center justify-between mb-12" vid="59">
-                                <div class="flex gap-2" vid="60">
-                                    <button class="px-4 py-2 text-[10px] font-black border-2 border-[#1F2A44] hover:bg-[#1F2A44] hover:text-[#FBF5EA] transition-all" vid="61">0.5x</button>
-                                    <button class="px-4 py-2 text-[10px] font-black bg-[#1F2A44] text-[#FBF5EA] border-2 border-[#1F2A44]" vid="62">1.0x</button>
-                                    <button class="px-4 py-2 text-[10px] font-black border-2 border-[#1F2A44] hover:bg-[#1F2A44] hover:text-[#FBF5EA] transition-all" vid="63">1.5x</button>
-                                </div>
-                                <div class="flex gap-4" vid="64">
-                                    <button class="text-2xl hover:text-[#E8762C] transition-colors" vid="65"><i class="ph-bold ph-rewind" vid="66"></i></button>
-                                    <button class="text-2xl hover:text-[#E8762C] transition-colors" vid="67"><i class="ph-bold ph-fast-forward" vid="68"></i></button>
-                                </div>
+                        <div class="w-full max-w-2xl bg-white border-4 border-black p-10 flex flex-col items-center gap-8" vid="67">
+                            <div class="w-full h-32 flex items-center justify-center gap-1.5 px-4" vid="68">
+                                <div class="w-2 bg-black waveform-bar h-12" vid="69"></div>
+                                <div class="w-2 bg-black waveform-bar h-24" vid="70"></div>
+                                <div class="w-2 bg-black waveform-bar h-16" vid="71"></div>
+                                <div class="w-2 bg-[#FF4D4D] waveform-bar h-32" vid="72"></div>
+                                <div class="w-2 bg-black waveform-bar h-20" vid="73"></div>
+                                <div class="w-2 bg-black waveform-bar h-28" vid="74"></div>
+                                <div class="w-2 bg-black waveform-bar h-14" vid="75"></div>
+                                <div class="w-2 bg-black waveform-bar h-24" vid="76"></div>
+                                <div class="w-2 bg-[#FF4D4D] waveform-bar h-10" vid="77"></div>
+                                <div class="w-2 bg-black waveform-bar h-32" vid="78"></div>
+                                <div class="w-2 bg-black waveform-bar h-18" vid="79"></div>
+                                <div class="w-2 bg-black waveform-bar h-26" vid="80"></div>
+                                <div class="w-2 bg-[#FF4D4D] waveform-bar h-12" vid="81"></div>
+                                <div class="w-2 bg-black waveform-bar h-22" vid="82"></div>
+                                <div class="w-2 bg-black waveform-bar h-14" vid="83"></div>
+                                <div class="w-2 bg-black waveform-bar h-20" vid="84"></div>
                             </div>
 
-                            <div class="flex items-center gap-8 mb-12" vid="69">
-                                <button class="w-24 h-24 bg-[#E8762C] hover:bg-[#1F2A44] text-[#FBF5EA] flex items-center justify-center transition-all group shrink-0" vid="70">
-                                    <i class="ph-fill ph-play text-4xl group-hover:scale-110 transition-transform" vid="71"></i>
-                                </button>
+                            <button class="w-28 h-28 bg-[#FF4D4D] text-white flex items-center justify-center hover:bg-black transition-all group shadow-[8px_8px_0px_0px_rgba(0,0,0,1)] active:translate-x-1 active:translate-y-1 active:shadow-none" vid="85">
+                                <i class="ph-fill ph-play text-5xl translate-x-1" vid="86"></i>
+                            </button>
 
-
-                                <div class="flex-1 h-24 flex items-center justify-between gap-1" vid="72">
-
-                                    <div class="bg-[#1F2A44] w-1.5 h-[30%] opacity-20" vid="73"></div>
-                                    <div class="bg-[#1F2A44] w-1.5 h-[50%] opacity-20" vid="74"></div>
-                                    <div class="bg-[#1F2A44] w-1.5 h-[70%] opacity-20" vid="75"></div>
-                                    <div class="bg-[#1F2A44] w-1.5 h-[90%] opacity-20" vid="76"></div>
-                                    <div class="bg-[#E8762C] w-1.5 h-[60%]" vid="77"></div>
-                                    <div class="bg-[#E8762C] w-1.5 h-[80%]" vid="78"></div>
-                                    <div class="bg-[#E8762C] w-1.5 h-[40%]" vid="79"></div>
-                                    <div class="bg-[#E8762C] w-1.5 h-[100%]" vid="80"></div>
-                                    <div class="bg-[#E8762C] w-1.5 h-[70%]" vid="81"></div>
-                                    <div class="bg-[#1F2A44] w-1.5 h-[50%] opacity-40" vid="82"></div>
-                                    <div class="bg-[#1F2A44] w-1.5 h-[30%] opacity-40" vid="83"></div>
-                                    <div class="bg-[#1F2A44] w-1.5 h-[60%] opacity-40" vid="84"></div>
-                                    <div class="bg-[#1F2A44] w-1.5 h-[85%] opacity-40" vid="85"></div>
-                                    <div class="bg-[#1F2A44] w-1.5 h-[40%] opacity-40" vid="86"></div>
-                                    <div class="bg-[#1F2A44] w-1.5 h-[20%] opacity-40" vid="87"></div>
-                                    <div class="bg-[#1F2A44] w-1.5 h-[50%] opacity-40" vid="88"></div>
-                                    <div class="bg-[#1F2A44] w-1.5 h-[90%] opacity-40" vid="89"></div>
-                                    <div class="bg-[#1F2A44] w-1.5 h-[30%] opacity-40" vid="90"></div>
-                                    <div class="bg-[#1F2A44] w-1.5 h-[15%] opacity-40" vid="91"></div>
-                                    <div class="bg-[#1F2A44] w-1.5 h-[45%] opacity-40" vid="92"></div>
+                            <div class="w-full flex items-center justify-between border-t-2 border-black pt-8" vid="87">
+                                <div class="flex gap-2" vid="88">
+                                    <button class="px-3 py-1 border-2 border-black font-black text-xs hover:bg-black hover:text-white" vid="89">0.5x</button>
+                                    <button class="px-3 py-1 bg-black text-white border-2 border-black font-black text-xs" vid="90">1x</button>
+                                    <button class="px-3 py-1 border-2 border-black font-black text-xs hover:bg-black hover:text-white" vid="91">1.5x</button>
                                 </div>
-
-                                <div class="text-right shrink-0" vid="93">
-                                    <p class="font-black text-2xl" vid="94">01:42</p>
-                                    <p class="text-[10px] font-black opacity-40 uppercase" vid="95">/ 03:55</p>
+                                <div class="flex items-center gap-4" vid="92">
+                                    <span class="text-xs font-black tracking-widest" vid="93">01:42 / 03:55</span>
+                                </div>
+                                <div class="flex gap-2" vid="94">
+                                    <button class="w-10 h-10 border-2 border-black flex items-center justify-center font-black hover:bg-black hover:text-white" title="A-B Repeat" vid="95">
+                                        <i class="ph-bold ph-repeat" vid="96"></i>
+                                    </button>
+                                    <button class="w-10 h-10 border-2 border-black flex items-center justify-center font-black hover:bg-black hover:text-white" vid="97">
+                                        <i class="ph-bold ph-skip-back" vid="98"></i>
+                                    </button>
+                                    <button class="w-10 h-10 border-2 border-black flex items-center justify-center font-black hover:bg-black hover:text-white" vid="99">
+                                        <i class="ph-bold ph-skip-forward" vid="100"></i>
+                                    </button>
                                 </div>
                             </div>
                         </div>
-                    </section>
-
-
-                    <section class="space-y-6" vid="96">
-                        <div class="flex items-center justify-between border-b-2 border-[#1F2A44] pb-2 mb-8" vid="97">
-                            <h4 class="text-2xl font-black uppercase tracking-tighter text-[#1F2A44]" vid="98">TRANSCRIPCIÓN / 转录原文</h4>
-                            <div class="w-12 h-2 bg-[#E8762C]" vid="99"></div>
-                        </div>
-
-
-                        <div class="space-y-4" vid="100">
-
-                            <div class="p-6 bg-[#FBF5EA] border-2 border-[#1F2A44] hover:bg-[#1F2A44]/5 transition-colors group" vid="101">
-                                <div class="flex items-start gap-4" vid="102">
-                                    <span class="text-[10px] font-black opacity-30 mt-1.5" vid="103">00:05</span>
-                                    <div class="flex-1" vid="104">
-                                        <p class="text-xl font-bold leading-relaxed text-[#1F2A44] mb-2" vid="105">¡Hola! ¿Está libre este asiento?</p>
-                                        <details class="group/translate" vid="106">
-                                            <summary class="list-none cursor-pointer" vid="107">
-                                                <span class="text-xs font-black text-[#E8762C] border-b-2 border-transparent hover:border-[#E8762C] transition-all" vid="108">显示释义</span>
-                                            </summary>
-                                            <p class="mt-3 text-[#1F2A44]/70 font-medium" vid="109">你好！这个位置有人坐吗？</p>
-                                        </details>
-                                    </div>
-                                    <button class="opacity-0 group-hover:opacity-100 transition-opacity text-[#E8762C]" vid="110"><i class="ph-bold ph-repeat text-xl" vid="111"></i></button>
-                                </div>
-                            </div>
-
-
-                            <div class="p-6 bg-[#1F2A44] border-2 border-[#1F2A44] text-[#FBF5EA] shadow-[8px_8px_0_0_#E8762C]" vid="112">
-                                <div class="flex items-start gap-4" vid="113">
-                                    <span class="text-[10px] font-black opacity-50 mt-1.5 text-[#E8762C]" vid="114">00:12</span>
-                                    <div class="flex-1" vid="115">
-                                        <p class="text-xl font-bold leading-relaxed mb-2" vid="116">Sí, por supuesto. Adelante.</p>
-                                        <details class="group/translate" open="" vid="117">
-                                            <summary class="list-none cursor-pointer" vid="118">
-                                                <span class="text-xs font-black text-[#E8762C]" vid="119">隐藏释义</span>
-                                            </summary>
-                                            <p class="mt-3 opacity-80 font-medium" vid="120">是的，当然。请坐。</p>
-                                        </details>
-                                    </div>
-                                    <i class="ph-fill ph-speaker-high text-[#E8762C] text-xl" vid="121"></i>
-                                </div>
-                            </div>
-
-
-                            <div class="p-6 bg-[#FBF5EA] border-2 border-[#1F2A44] hover:bg-[#1F2A44]/5 transition-colors group" vid="122">
-                                <div class="flex items-start gap-4" vid="123">
-                                    <span class="text-[10px] font-black opacity-30 mt-1.5" vid="124">00:18</span>
-                                    <div class="flex-1" vid="125">
-                                        <p class="text-xl font-bold leading-relaxed text-[#1F2A44] mb-2" vid="126">Muchas gracias. Me llamo Carlos, ¿y tú?</p>
-                                        <details class="group/translate" vid="127">
-                                            <summary class="list-none cursor-pointer" vid="128">
-                                                <span class="text-xs font-black text-[#E8762C] border-b-2 border-transparent hover:border-[#E8762C] transition-all" vid="129">显示释义</span>
-                                            </summary>
-                                            <p class="mt-3 text-[#1F2A44]/70 font-medium" vid="130">非常感谢。我叫卡洛斯，你呢？</p>
-                                        </details>
-                                    </div>
-                                    <button class="opacity-0 group-hover:opacity-100 transition-opacity text-[#E8762C]" vid="131"><i class="ph-bold ph-repeat text-xl" vid="132"></i></button>
-                                </div>
-                            </div>
-
-
-                             <div class="p-6 bg-[#FBF5EA] border-2 border-[#1F2A44] hover:bg-[#1F2A44]/5 transition-colors group" vid="133">
-                                <div class="flex items-start gap-4" vid="134">
-                                    <span class="text-[10px] font-black opacity-30 mt-1.5" vid="135">00:25</span>
-                                    <div class="flex-1" vid="136">
-                                        <p class="text-xl font-bold leading-relaxed text-[#1F2A44] mb-2" vid="137">Encantada, Carlos. Yo soy Elena. ¿Eres de aquí?</p>
-                                        <details class="group/translate" vid="138">
-                                            <summary class="list-none cursor-pointer" vid="139">
-                                                <span class="text-xs font-black text-[#E8762C] border-b-2 border-transparent hover:border-[#E8762C] transition-all" vid="140">显示释义</span>
-                                            </summary>
-                                            <p class="mt-3 text-[#1F2A44]/70 font-medium" vid="141">很高兴认识你，卡洛斯。我是埃琳娜。你是本地人吗？</p>
-                                        </details>
-                                    </div>
-                                    <button class="opacity-0 group-hover:opacity-100 transition-opacity text-[#E8762C]" vid="142"><i class="ph-bold ph-repeat text-xl" vid="143"></i></button>
-                                </div>
-                            </div>
-                        </div>
-                    </section>
+                    </div>
                 </div>
+
+                <aside class="w-[450px] flex flex-col bg-white overflow-hidden" vid="101">
+                    <div class="p-8 border-b-2 border-black flex justify-between items-center" vid="102">
+                        <h4 class="text-xl font-black uppercase tracking-tighter" vid="103">TRANSCRIPT / 文本</h4>
+                        <div class="flex gap-2" vid="104">
+                            <button class="text-xs font-black border-b-2 border-black" vid="105">ESP</button>
+                            <button class="text-xs font-black opacity-30" vid="106">CN</button>
+                        </div>
+                    </div>
+
+                    <div class="flex-1 overflow-y-auto p-8 space-y-6" vid="107">
+                        <div class="group cursor-pointer p-6 border-2 border-black active-line" vid="108">
+                            <p class="text-lg font-black leading-tight mb-3" vid="109">¡Hola! Buenos días, ¿cómo estás hoy?</p>
+                            <div class="flex items-center justify-between" vid="110">
+                                <span class="text-[10px] font-black uppercase opacity-60" vid="111">00:02</span>
+                                <button class="text-[10px] font-black border-b border-white hover:opacity-100 opacity-80" vid="112">SHOW MEANING</button>
+                            </div>
+                        </div>
+
+                        <div class="group cursor-pointer p-6 border-2 border-black hover:border-[#FF4D4D] transition-colors" vid="113">
+                            <p class="text-lg font-black leading-tight mb-3" vid="114">Estoy muy bien, gracias. El clima está increíble.</p>
+                            <div class="flex items-center justify-between" vid="115">
+                                <span class="text-[10px] font-black uppercase opacity-40" vid="116">00:08</span>
+                                <button class="text-[10px] font-black border-b border-black text-[#FF4D4D] hover:bg-[#FF4D4D] hover:text-white" vid="117">SHOW MEANING</button>
+                            </div>
+                        </div>
+
+                        <div class="group cursor-pointer p-6 border-2 border-black hover:border-[#FF4D4D] transition-colors" vid="118">
+                            <p class="text-lg font-black leading-tight mb-3" vid="119">¿Quieres tomar un café en la Plaza Mayor?</p>
+                            <div class="flex items-center justify-between" vid="120">
+                                <span class="text-[10px] font-black uppercase opacity-40" vid="121">00:15</span>
+                                <button class="text-[10px] font-black border-b border-black text-[#FF4D4D] hover:bg-[#FF4D4D] hover:text-white" vid="122">SHOW MEANING</button>
+                            </div>
+                        </div>
+
+                        <div class="group cursor-pointer p-6 border-2 border-black opacity-30 hover:opacity-100 transition-all" vid="123">
+                            <p class="text-lg font-black leading-tight mb-3" vid="124">¡Claro que sí! Me encanta esa parte de Madrid.</p>
+                            <div class="flex items-center justify-between" vid="125">
+                                <span class="text-[10px] font-black uppercase opacity-40" vid="126">00:22</span>
+                                <button class="text-[10px] font-black border-b border-black text-[#FF4D4D]" vid="127">SHOW MEANING</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="p-8 border-t-4 border-black bg-black text-white" vid="128">
+                        <div class="flex justify-between items-end mb-4" vid="129">
+                            <span class="text-[10px] font-black tracking-widest uppercase text-[#FF4D4D]" vid="130">LESSON PROGRESS</span>
+                            <span class="text-xl font-black" vid="131">45%</span>
+                        </div>
+                        <div class="h-4 bg-white/20 overflow-hidden" vid="132">
+                            <div class="h-full bg-[#FF4D4D] w-[45%]" vid="133"></div>
+                        </div>
+                    </div>
+                </aside>
             </div>
-
-
-            <footer class="h-20 border-t-2 border-[#1F2A44] bg-[#FBF5EA] px-8 flex items-center justify-between shrink-0" vid="144">
-                <div class="flex gap-4" vid="145">
-                    <button class="px-6 py-2 border-2 border-[#1F2A44] font-black text-xs hover:bg-[#1F2A44] hover:text-[#FBF5EA] transition-all" vid="146">退出练习</button>
-                    <button class="px-6 py-2 border-2 border-[#1F2A44] font-black text-xs hover:bg-[#1F2A44] hover:text-[#FBF5EA] transition-all" vid="147">
-                        <i class="ph-bold ph-bookmark-simple mr-2" vid="148"></i>保存对话
-                    </button>
-                </div>
-                <button class="px-10 py-3 bg-[#E8762C] text-[#FBF5EA] font-black text-sm hover:bg-[#1F2A44] transition-all flex items-center gap-2 shadow-[4px_4px_0_0_#1F2A44]" vid="149">
-                    完成该课 <i class="ph-bold ph-arrow-right" vid="150"></i>
-                </button>
-            </footer>
         </main>
     </div>
-
 
 </body></html>
