@@ -1,0 +1,1262 @@
+<html lang="zh-CN" vid="0"><head vid="1">
+    <meta charset="UTF-8" vid="2">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" vid="3">
+    <title vid="4">设置 - ¡Hola! 西班牙语学习助手</title>
+
+    <link rel="stylesheet" href="icons/icons.css">
+    <style vid="7">
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700;1,900&family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+        ::-webkit-scrollbar { width: 6px; }
+        ::-webkit-scrollbar-track { background: transparent; }
+        ::-webkit-scrollbar-thumb { background: #000; border-radius: 0; }
+
+        .font-spanish-serif { font-family: 'Playfair Display', serif; }
+        .font-ui { font-family: 'Inter', sans-serif; }
+
+        .focus-ring { outline: none; }
+        .focus-ring:focus-visible { ring: 2px solid #FF4D4D; ring-offset: 2px; }
+
+        .toggle-checkbox:checked + .toggle-track { background-color: #000; }
+        .toggle-checkbox:checked + .toggle-track .toggle-thumb { transform: translateX(24px); background-color: #FF4D4D; }
+
+        :root {
+            --coral: #FF4D4D;
+        }
+    </style>
+
+  <style type="text/css">
+*, ::before, ::after {
+  --tw-border-spacing-x: 0;
+  --tw-border-spacing-y: 0;
+  --tw-translate-x: 0;
+  --tw-translate-y: 0;
+  --tw-rotate: 0;
+  --tw-skew-x: 0;
+  --tw-skew-y: 0;
+  --tw-scale-x: 1;
+  --tw-scale-y: 1;
+  --tw-pan-x:  ;
+  --tw-pan-y:  ;
+  --tw-pinch-zoom:  ;
+  --tw-scroll-snap-strictness: proximity;
+  --tw-gradient-from-position:  ;
+  --tw-gradient-via-position:  ;
+  --tw-gradient-to-position:  ;
+  --tw-ordinal:  ;
+  --tw-slashed-zero:  ;
+  --tw-numeric-figure:  ;
+  --tw-numeric-spacing:  ;
+  --tw-numeric-fraction:  ;
+  --tw-ring-inset:  ;
+  --tw-ring-offset-width: 0px;
+  --tw-ring-offset-color: #fff;
+  --tw-ring-color: rgb(59 130 246 / 0.5);
+  --tw-ring-offset-shadow: 0 0 #0000;
+  --tw-ring-shadow: 0 0 #0000;
+  --tw-shadow: 0 0 #0000;
+  --tw-shadow-colored: 0 0 #0000;
+  --tw-blur:  ;
+  --tw-brightness:  ;
+  --tw-contrast:  ;
+  --tw-grayscale:  ;
+  --tw-hue-rotate:  ;
+  --tw-invert:  ;
+  --tw-saturate:  ;
+  --tw-sepia:  ;
+  --tw-drop-shadow:  ;
+  --tw-backdrop-blur:  ;
+  --tw-backdrop-brightness:  ;
+  --tw-backdrop-contrast:  ;
+  --tw-backdrop-grayscale:  ;
+  --tw-backdrop-hue-rotate:  ;
+  --tw-backdrop-invert:  ;
+  --tw-backdrop-opacity:  ;
+  --tw-backdrop-saturate:  ;
+  --tw-backdrop-sepia:  ;
+  --tw-contain-size:  ;
+  --tw-contain-layout:  ;
+  --tw-contain-paint:  ;
+  --tw-contain-style:  ;
+}
+
+::backdrop {
+  --tw-border-spacing-x: 0;
+  --tw-border-spacing-y: 0;
+  --tw-translate-x: 0;
+  --tw-translate-y: 0;
+  --tw-rotate: 0;
+  --tw-skew-x: 0;
+  --tw-skew-y: 0;
+  --tw-scale-x: 1;
+  --tw-scale-y: 1;
+  --tw-pan-x:  ;
+  --tw-pan-y:  ;
+  --tw-pinch-zoom:  ;
+  --tw-scroll-snap-strictness: proximity;
+  --tw-gradient-from-position:  ;
+  --tw-gradient-via-position:  ;
+  --tw-gradient-to-position:  ;
+  --tw-ordinal:  ;
+  --tw-slashed-zero:  ;
+  --tw-numeric-figure:  ;
+  --tw-numeric-spacing:  ;
+  --tw-numeric-fraction:  ;
+  --tw-ring-inset:  ;
+  --tw-ring-offset-width: 0px;
+  --tw-ring-offset-color: #fff;
+  --tw-ring-color: rgb(59 130 246 / 0.5);
+  --tw-ring-offset-shadow: 0 0 #0000;
+  --tw-ring-shadow: 0 0 #0000;
+  --tw-shadow: 0 0 #0000;
+  --tw-shadow-colored: 0 0 #0000;
+  --tw-blur:  ;
+  --tw-brightness:  ;
+  --tw-contrast:  ;
+  --tw-grayscale:  ;
+  --tw-hue-rotate:  ;
+  --tw-invert:  ;
+  --tw-saturate:  ;
+  --tw-sepia:  ;
+  --tw-drop-shadow:  ;
+  --tw-backdrop-blur:  ;
+  --tw-backdrop-brightness:  ;
+  --tw-backdrop-contrast:  ;
+  --tw-backdrop-grayscale:  ;
+  --tw-backdrop-hue-rotate:  ;
+  --tw-backdrop-invert:  ;
+  --tw-backdrop-opacity:  ;
+  --tw-backdrop-saturate:  ;
+  --tw-backdrop-sepia:  ;
+  --tw-contain-size:  ;
+  --tw-contain-layout:  ;
+  --tw-contain-paint:  ;
+  --tw-contain-style:  ;
+}/*
+! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com
+*//*
+1. Prevent padding and border from affecting element width. (https://github.com/mozdevs/cssremedy/issues/4)
+2. Allow adding a border to an element by just adding a border-width. (https://github.com/tailwindcss/tailwindcss/pull/116)
+*/
+
+*,
+::before,
+::after {
+  box-sizing: border-box; /* 1 */
+  border-width: 0; /* 2 */
+  border-style: solid; /* 2 */
+  border-color: #e5e7eb; /* 2 */
+}
+
+::before,
+::after {
+  --tw-content: '';
+}
+
+/*
+1. Use a consistent sensible line-height in all browsers.
+2. Prevent adjustments of font size after orientation changes in iOS.
+3. Use a more readable tab size.
+4. Use the user's configured `sans` font-family by default.
+5. Use the user's configured `sans` font-feature-settings by default.
+6. Use the user's configured `sans` font-variation-settings by default.
+7. Disable tap highlights on iOS
+*/
+
+html,
+:host {
+  line-height: 1.5; /* 1 */
+  -webkit-text-size-adjust: 100%; /* 2 */
+  -moz-tab-size: 4; /* 3 */
+  tab-size: 4; /* 3 */
+  font-family: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji"; /* 4 */
+  font-feature-settings: normal; /* 5 */
+  font-variation-settings: normal; /* 6 */
+  -webkit-tap-highlight-color: transparent; /* 7 */
+}
+
+/*
+1. Remove the margin in all browsers.
+2. Inherit line-height from `html` so users can set them as a class directly on the `html` element.
+*/
+
+body {
+  margin: 0; /* 1 */
+  line-height: inherit; /* 2 */
+}
+
+/*
+1. Add the correct height in Firefox.
+2. Correct the inheritance of border color in Firefox. (https://bugzilla.mozilla.org/show_bug.cgi?id=190655)
+3. Ensure horizontal rules are visible by default.
+*/
+
+hr {
+  height: 0; /* 1 */
+  color: inherit; /* 2 */
+  border-top-width: 1px; /* 3 */
+}
+
+/*
+Add the correct text decoration in Chrome, Edge, and Safari.
+*/
+
+abbr:where([title]) {
+  text-decoration: underline dotted;
+}
+
+/*
+Remove the default font size and weight for headings.
+*/
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-size: inherit;
+  font-weight: inherit;
+}
+
+/*
+Reset links to optimize for opt-in styling instead of opt-out.
+*/
+
+a {
+  color: inherit;
+  text-decoration: inherit;
+}
+
+/*
+Add the correct font weight in Edge and Safari.
+*/
+
+b,
+strong {
+  font-weight: bolder;
+}
+
+/*
+1. Use the user's configured `mono` font-family by default.
+2. Use the user's configured `mono` font-feature-settings by default.
+3. Use the user's configured `mono` font-variation-settings by default.
+4. Correct the odd `em` font sizing in all browsers.
+*/
+
+code,
+kbd,
+samp,
+pre {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace; /* 1 */
+  font-feature-settings: normal; /* 2 */
+  font-variation-settings: normal; /* 3 */
+  font-size: 1em; /* 4 */
+}
+
+/*
+Add the correct font size in all browsers.
+*/
+
+small {
+  font-size: 80%;
+}
+
+/*
+Prevent `sub` and `sup` elements from affecting the line height in all browsers.
+*/
+
+sub,
+sup {
+  font-size: 75%;
+  line-height: 0;
+  position: relative;
+  vertical-align: baseline;
+}
+
+sub {
+  bottom: -0.25em;
+}
+
+sup {
+  top: -0.5em;
+}
+
+/*
+1. Remove text indentation from table contents in Chrome and Safari. (https://bugs.chromium.org/p/chromium/issues/detail?id=999088, https://bugs.webkit.org/show_bug.cgi?id=201297)
+2. Correct table border color inheritance in all Chrome and Safari. (https://bugs.chromium.org/p/chromium/issues/detail?id=935729, https://bugs.webkit.org/show_bug.cgi?id=195016)
+3. Remove gaps between table borders by default.
+*/
+
+table {
+  text-indent: 0; /* 1 */
+  border-color: inherit; /* 2 */
+  border-collapse: collapse; /* 3 */
+}
+
+/*
+1. Change the font styles in all browsers.
+2. Remove the margin in Firefox and Safari.
+3. Remove default padding in all browsers.
+*/
+
+button,
+input,
+optgroup,
+select,
+textarea {
+  font-family: inherit; /* 1 */
+  font-feature-settings: inherit; /* 1 */
+  font-variation-settings: inherit; /* 1 */
+  font-size: 100%; /* 1 */
+  font-weight: inherit; /* 1 */
+  line-height: inherit; /* 1 */
+  letter-spacing: inherit; /* 1 */
+  color: inherit; /* 1 */
+  margin: 0; /* 2 */
+  padding: 0; /* 3 */
+}
+
+/*
+Remove the inheritance of text transform in Edge and Firefox.
+*/
+
+button,
+select {
+  text-transform: none;
+}
+
+/*
+1. Correct the inability to style clickable types in iOS and Safari.
+2. Remove default button styles.
+*/
+
+button,
+input:where([type='button']),
+input:where([type='reset']),
+input:where([type='submit']) {
+  -webkit-appearance: button; /* 1 */
+  background-color: transparent; /* 2 */
+  background-image: none; /* 2 */
+}
+
+/*
+Use the modern Firefox focus style for all focusable elements.
+*/
+
+:-moz-focusring {
+  outline: auto;
+}
+
+/*
+Remove the additional `:invalid` styles in Firefox. (https://github.com/mozilla/gecko-dev/blob/2f9eacd9d3d995c937b4251a5557d95d494c9be1/layout/style/res/forms.css#L728-L737)
+*/
+
+:-moz-ui-invalid {
+  box-shadow: none;
+}
+
+/*
+Add the correct vertical alignment in Chrome and Firefox.
+*/
+
+progress {
+  vertical-align: baseline;
+}
+
+/*
+Correct the cursor style of increment and decrement buttons in Safari.
+*/
+
+::-webkit-inner-spin-button,
+::-webkit-outer-spin-button {
+  height: auto;
+}
+
+/*
+1. Correct the odd appearance in Chrome and Safari.
+2. Correct the outline style in Safari.
+*/
+
+[type='search'] {
+  -webkit-appearance: textfield; /* 1 */
+  outline-offset: -2px; /* 2 */
+}
+
+/*
+Remove the inner padding in Chrome and Safari on macOS.
+*/
+
+::-webkit-search-decoration {
+  -webkit-appearance: none;
+}
+
+/*
+1. Correct the inability to style clickable types in iOS and Safari.
+2. Change font properties to `inherit` in Safari.
+*/
+
+::-webkit-file-upload-button {
+  -webkit-appearance: button; /* 1 */
+  font: inherit; /* 2 */
+}
+
+/*
+Add the correct display in Chrome and Safari.
+*/
+
+summary {
+  display: list-item;
+}
+
+/*
+Removes the default spacing and border for appropriate elements.
+*/
+
+blockquote,
+dl,
+dd,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+hr,
+figure,
+p,
+pre {
+  margin: 0;
+}
+
+fieldset {
+  margin: 0;
+  padding: 0;
+}
+
+legend {
+  padding: 0;
+}
+
+ol,
+ul,
+menu {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+/*
+Reset default styling for dialogs.
+*/
+dialog {
+  padding: 0;
+}
+
+/*
+Prevent resizing textareas horizontally by default.
+*/
+
+textarea {
+  resize: vertical;
+}
+
+/*
+1. Reset the default placeholder opacity in Firefox. (https://github.com/tailwindlabs/tailwindcss/issues/3300)
+2. Set the default placeholder color to the user's configured gray 400 color.
+*/
+
+input::placeholder,
+textarea::placeholder {
+  opacity: 1; /* 1 */
+  color: #9ca3af; /* 2 */
+}
+
+/*
+Set the default cursor for buttons.
+*/
+
+button,
+[role="button"] {
+  cursor: pointer;
+}
+
+/*
+Make sure disabled buttons don't get the pointer cursor.
+*/
+:disabled {
+  cursor: default;
+}
+
+/*
+1. Make replaced elements `display: block` by default. (https://github.com/mozdevs/cssremedy/issues/14)
+2. Add `vertical-align: middle` to align replaced elements more sensibly by default. (https://github.com/jensimmons/cssremedy/issues/14#issuecomment-634934210)
+   This can trigger a poorly considered lint error in some tools but is included by design.
+*/
+
+img,
+svg,
+video,
+canvas,
+audio,
+iframe,
+embed,
+object {
+  display: block; /* 1 */
+  vertical-align: middle; /* 2 */
+}
+
+/*
+Constrain images and videos to the parent width and preserve their intrinsic aspect ratio. (https://github.com/mozdevs/cssremedy/issues/14)
+*/
+
+img,
+video {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Make elements with the HTML hidden attribute stay hidden by default */
+[hidden]:where(:not([hidden="until-found"])) {
+  display: none;
+}
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border-width: 0;
+}
+.absolute {
+  position: absolute;
+}
+.relative {
+  position: relative;
+}
+.sticky {
+  position: sticky;
+}
+.left-1 {
+  left: 0.25rem;
+}
+.top-0 {
+  top: 0px;
+}
+.top-1 {
+  top: 0.25rem;
+}
+.z-10 {
+  z-index: 10;
+}
+.z-20 {
+  z-index: 20;
+}
+.col-span-5 {
+  grid-column: span 5 / span 5;
+}
+.col-span-7 {
+  grid-column: span 7 / span 7;
+}
+.mx-auto {
+  margin-left: auto;
+  margin-right: auto;
+}
+.mb-12 {
+  margin-bottom: 3rem;
+}
+.mb-16 {
+  margin-bottom: 4rem;
+}
+.mb-4 {
+  margin-bottom: 1rem;
+}
+.mb-8 {
+  margin-bottom: 2rem;
+}
+.mt-1 {
+  margin-top: 0.25rem;
+}
+.mt-2 {
+  margin-top: 0.5rem;
+}
+.mt-3 {
+  margin-top: 0.75rem;
+}
+.mt-8 {
+  margin-top: 2rem;
+}
+.block {
+  display: block;
+}
+.flex {
+  display: flex;
+}
+.inline-flex {
+  display: inline-flex;
+}
+.grid {
+  display: grid;
+}
+.aspect-square {
+  aspect-ratio: 1 / 1;
+}
+.h-10 {
+  height: 2.5rem;
+}
+.h-2 {
+  height: 0.5rem;
+}
+.h-20 {
+  height: 5rem;
+}
+.h-6 {
+  height: 1.5rem;
+}
+.h-8 {
+  height: 2rem;
+}
+.h-full {
+  height: 100%;
+}
+.h-screen {
+  height: 100vh;
+}
+.w-10 {
+  width: 2.5rem;
+}
+.w-12 {
+  width: 3rem;
+}
+.w-14 {
+  width: 3.5rem;
+}
+.w-6 {
+  width: 1.5rem;
+}
+.w-64 {
+  width: 16rem;
+}
+.w-full {
+  width: 100%;
+}
+.min-w-0 {
+  min-width: 0px;
+}
+.max-w-7xl {
+  max-width: 80rem;
+}
+.max-w-md {
+  max-width: 28rem;
+}
+.flex-1 {
+  flex: 1 1 0%;
+}
+.shrink-0 {
+  flex-shrink: 0;
+}
+.transform {
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
+}
+.cursor-pointer {
+  cursor: pointer;
+}
+.grid-cols-12 {
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+}
+.grid-cols-3 {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.grid-cols-7 {
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+}
+.flex-col {
+  flex-direction: column;
+}
+.items-end {
+  align-items: flex-end;
+}
+.items-center {
+  align-items: center;
+}
+.justify-center {
+  justify-content: center;
+}
+.justify-between {
+  justify-content: space-between;
+}
+.gap-12 {
+  gap: 3rem;
+}
+.gap-2 {
+  gap: 0.5rem;
+}
+.gap-3 {
+  gap: 0.75rem;
+}
+.gap-4 {
+  gap: 1rem;
+}
+.gap-6 {
+  gap: 1.5rem;
+}
+.space-y-1 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-y-reverse: 0;
+  margin-top: calc(0.25rem * calc(1 - var(--tw-space-y-reverse)));
+  margin-bottom: calc(0.25rem * var(--tw-space-y-reverse));
+}
+.space-y-12 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-y-reverse: 0;
+  margin-top: calc(3rem * calc(1 - var(--tw-space-y-reverse)));
+  margin-bottom: calc(3rem * var(--tw-space-y-reverse));
+}
+.space-y-4 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-y-reverse: 0;
+  margin-top: calc(1rem * calc(1 - var(--tw-space-y-reverse)));
+  margin-bottom: calc(1rem * var(--tw-space-y-reverse));
+}
+.space-y-6 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-y-reverse: 0;
+  margin-top: calc(1.5rem * calc(1 - var(--tw-space-y-reverse)));
+  margin-bottom: calc(1.5rem * var(--tw-space-y-reverse));
+}
+.overflow-hidden {
+  overflow: hidden;
+}
+.overflow-y-auto {
+  overflow-y: auto;
+}
+.rounded-none {
+  border-radius: 0px;
+}
+.border {
+  border-width: 1px;
+}
+.border-2 {
+  border-width: 2px;
+}
+.border-4 {
+  border-width: 4px;
+}
+.border-b {
+  border-bottom-width: 1px;
+}
+.border-b-2 {
+  border-bottom-width: 2px;
+}
+.border-r {
+  border-right-width: 1px;
+}
+.border-t {
+  border-top-width: 1px;
+}
+.border-t-2 {
+  border-top-width: 2px;
+}
+.border-\[\#FF4D4D\] {
+  --tw-border-opacity: 1;
+  border-color: rgb(255 77 77 / var(--tw-border-opacity, 1));
+}
+.border-black {
+  --tw-border-opacity: 1;
+  border-color: rgb(0 0 0 / var(--tw-border-opacity, 1));
+}
+.border-black\/10 {
+  border-color: rgb(0 0 0 / 0.1);
+}
+.bg-\[\#FF4D4D\] {
+  --tw-bg-opacity: 1;
+  background-color: rgb(255 77 77 / var(--tw-bg-opacity, 1));
+}
+.bg-\[\#FF4D4D\]\/5 {
+  background-color: rgb(255 77 77 / 0.05);
+}
+.bg-black {
+  --tw-bg-opacity: 1;
+  background-color: rgb(0 0 0 / var(--tw-bg-opacity, 1));
+}
+.bg-black\/10 {
+  background-color: rgb(0 0 0 / 0.1);
+}
+.bg-black\/5 {
+  background-color: rgb(0 0 0 / 0.05);
+}
+.bg-white {
+  --tw-bg-opacity: 1;
+  background-color: rgb(255 255 255 / var(--tw-bg-opacity, 1));
+}
+.p-1\.5 {
+  padding: 0.375rem;
+}
+.p-12 {
+  padding: 3rem;
+}
+.p-6 {
+  padding: 1.5rem;
+}
+.p-8 {
+  padding: 2rem;
+}
+.px-1\.5 {
+  padding-left: 0.375rem;
+  padding-right: 0.375rem;
+}
+.px-3 {
+  padding-left: 0.75rem;
+  padding-right: 0.75rem;
+}
+.px-4 {
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+.px-8 {
+  padding-left: 2rem;
+  padding-right: 2rem;
+}
+.py-0\.5 {
+  padding-top: 0.125rem;
+  padding-bottom: 0.125rem;
+}
+.py-1 {
+  padding-top: 0.25rem;
+  padding-bottom: 0.25rem;
+}
+.py-3 {
+  padding-top: 0.75rem;
+  padding-bottom: 0.75rem;
+}
+.py-4 {
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+}
+.py-6 {
+  padding-top: 1.5rem;
+  padding-bottom: 1.5rem;
+}
+.py-8 {
+  padding-top: 2rem;
+  padding-bottom: 2rem;
+}
+.pb-2 {
+  padding-bottom: 0.5rem;
+}
+.pb-4 {
+  padding-bottom: 1rem;
+}
+.pt-6 {
+  padding-top: 1.5rem;
+}
+.pt-8 {
+  padding-top: 2rem;
+}
+.text-right {
+  text-align: right;
+}
+.text-2xl {
+  font-size: 1.5rem;
+  line-height: 2rem;
+}
+.text-3xl {
+  font-size: 1.875rem;
+  line-height: 2.25rem;
+}
+.text-4xl {
+  font-size: 2.25rem;
+  line-height: 2.5rem;
+}
+.text-6xl {
+  font-size: 3.75rem;
+  line-height: 1;
+}
+.text-7xl {
+  font-size: 4.5rem;
+  line-height: 1;
+}
+.text-\[10px\] {
+  font-size: 10px;
+}
+.text-lg {
+  font-size: 1.125rem;
+  line-height: 1.75rem;
+}
+.text-sm {
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+}
+.text-xl {
+  font-size: 1.25rem;
+  line-height: 1.75rem;
+}
+.text-xs {
+  font-size: 0.75rem;
+  line-height: 1rem;
+}
+.font-black {
+  font-weight: 900;
+}
+.font-bold {
+  font-weight: 700;
+}
+.uppercase {
+  text-transform: uppercase;
+}
+.italic {
+  font-style: italic;
+}
+.leading-tight {
+  line-height: 1.25;
+}
+.tracking-\[0\.2em\] {
+  letter-spacing: 0.2em;
+}
+.tracking-\[0\.3em\] {
+  letter-spacing: 0.3em;
+}
+.tracking-tight {
+  letter-spacing: -0.025em;
+}
+.tracking-tighter {
+  letter-spacing: -0.05em;
+}
+.tracking-widest {
+  letter-spacing: 0.1em;
+}
+.text-\[\#FF4D4D\] {
+  --tw-text-opacity: 1;
+  color: rgb(255 77 77 / var(--tw-text-opacity, 1));
+}
+.text-black {
+  --tw-text-opacity: 1;
+  color: rgb(0 0 0 / var(--tw-text-opacity, 1));
+}
+.text-black\/30 {
+  color: rgb(0 0 0 / 0.3);
+}
+.text-black\/40 {
+  color: rgb(0 0 0 / 0.4);
+}
+.text-white {
+  --tw-text-opacity: 1;
+  color: rgb(255 255 255 / var(--tw-text-opacity, 1));
+}
+.opacity-40 {
+  opacity: 0.4;
+}
+.outline {
+  outline-style: solid;
+}
+.ring {
+  --tw-ring-offset-shadow: var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);
+  --tw-ring-shadow: var(--tw-ring-inset) 0 0 0 calc(3px + var(--tw-ring-offset-width)) var(--tw-ring-color);
+  box-shadow: var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000);
+}
+.transition-all {
+  transition-property: all;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 150ms;
+}
+.transition-colors {
+  transition-property: color, background-color, border-color, text-decoration-color, fill, stroke;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 150ms;
+}
+.transition-transform {
+  transition-property: transform;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 150ms;
+}
+.hover\:bg-\[\#FF4D4D\]:hover {
+  --tw-bg-opacity: 1;
+  background-color: rgb(255 77 77 / var(--tw-bg-opacity, 1));
+}
+.hover\:bg-black:hover {
+  --tw-bg-opacity: 1;
+  background-color: rgb(0 0 0 / var(--tw-bg-opacity, 1));
+}
+.hover\:text-white:hover {
+  --tw-text-opacity: 1;
+  color: rgb(255 255 255 / var(--tw-text-opacity, 1));
+}
+.group:hover .group-hover\:translate-x-2 {
+  --tw-translate-x: 0.5rem;
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
+}
+.group:hover .group-hover\:text-\[\#FF4D4D\] {
+  --tw-text-opacity: 1;
+  color: rgb(255 77 77 / var(--tw-text-opacity, 1));
+}
+.group:hover .group-hover\:text-white {
+  --tw-text-opacity: 1;
+  color: rgb(255 255 255 / var(--tw-text-opacity, 1));
+}* {
+      -ms-overflow-style: none !important;
+      scrollbar-width: none !important;
+    }
+
+    *::-webkit-scrollbar {
+      display: none !important;
+      width: 0 !important;
+      height: 0 !important;
+    }
+  </style></head>
+<body class="bg-white font-ui overflow-hidden" vid="8">
+
+    <div id="main-view" class="w-full h-screen flex bg-white text-black" vid="9">
+
+
+        <nav id="sidebar" class="w-64 h-full flex flex-col border-r border-black bg-white z-10 shrink-0" vid="10">
+            <div class="p-8 pb-4" vid="11">
+                <h1 class="text-2xl font-black tracking-tighter flex items-center gap-2" vid="12">
+                    <span class="p-1.5 bg-black text-white rounded-none" vid="13"><i class="ph-bold ph-translate" vid="14"></i></span>
+                    <span id="brand-text" vid="15">¡HOLA!</span>
+                </h1>
+                <p class="text-[10px] uppercase tracking-[0.2em] text-black/40 mt-3 font-bold" vid="16">ESTUDIO DE ESPAÑOL</p>
+            </div>
+
+            <div class="flex-1 px-4 py-8 space-y-1" vid="17">
+                <a href="#" class="flex items-center gap-3 px-4 py-3 text-black hover:bg-black hover:text-white transition-all font-bold group" vid="18">
+                    <i class="ph-bold ph-house-line text-lg" vid="19"></i>
+                    <span vid="20">学习总览</span>
+                </a>
+                <a href="#" class="flex items-center justify-between px-4 py-3 text-black hover:bg-black hover:text-white transition-all font-bold group" vid="21">
+                    <div class="flex items-center gap-3" vid="22">
+                        <i class="ph-bold ph-plus-square text-lg" vid="23"></i>
+                        <span vid="24">学习新词</span>
+                    </div>
+                    <span class="bg-[#FF4D4D] text-white text-[10px] font-black px-1.5 py-0.5" vid="25">25</span>
+                </a>
+                <a href="#" class="flex items-center gap-3 px-4 py-3 text-black hover:bg-black hover:text-white transition-all font-bold group" vid="26">
+                    <i class="ph-bold ph-clock-counter-clockwise text-lg" vid="27"></i>
+                    <span vid="28">间隔复习</span>
+                </a>
+
+                <div class="pt-8 pb-2 px-4" vid="29">
+                    <span class="text-[10px] uppercase tracking-widest text-black/30 font-black" vid="30">SKILLS</span>
+                </div>
+
+                <a href="#" class="flex items-center gap-3 px-4 py-3 text-black hover:bg-black hover:text-white transition-all font-bold group" vid="31">
+                    <i class="ph-bold ph-headphones text-lg" vid="32"></i>
+                    <span vid="33">听力练习</span>
+                </a>
+                <a href="#" class="flex items-center gap-3 px-4 py-3 text-black hover:bg-black hover:text-white transition-all font-bold group" vid="34">
+                    <i class="ph-bold ph-microphone text-lg" vid="35"></i>
+                    <span vid="36">口语练习</span>
+                </a>
+
+                <div class="pt-8 pb-2 px-4" vid="37">
+                    <span class="text-[10px] uppercase tracking-widest text-black/30 font-black" vid="38">SYSTEM</span>
+                </div>
+            </div>
+
+            <div class="px-4 py-6 border-t border-black space-y-1" vid="39">
+                <a href="#" class="flex items-center gap-3 px-4 py-3 text-black hover:bg-black hover:text-white transition-all font-bold group" vid="40">
+                    <i class="ph-bold ph-books text-lg" vid="41"></i>
+                    <span vid="42">词库</span>
+                </a>
+                <a href="#" class="flex items-center gap-3 px-4 py-3 bg-black text-white font-bold transition-all" vid="43">
+                    <i class="ph-bold ph-gear text-lg" vid="44"></i>
+                    <span vid="45">设置</span>
+                </a>
+            </div>
+        </nav>
+
+
+        <main class="flex-1 flex flex-col min-w-0 overflow-y-auto" vid="46">
+            <header class="h-20 px-8 border-b border-black flex items-center justify-between shrink-0 bg-white sticky top-0 z-20" vid="47">
+                <h2 id="page-title" class="text-xs font-black text-black uppercase tracking-[0.3em]" vid="48">偏好设置 / SETTINGS</h2>
+                <div class="flex items-center gap-6" vid="49">
+                    <div id="streak-pill" class="flex items-center gap-2 bg-white text-black border-2 border-[#FF4D4D] px-3 py-1" vid="50">
+                        <i class="ph-fill ph-fire text-[#FF4D4D]" vid="51"></i>
+                        <span class="text-xs font-black" vid="52">12 DAYS</span>
+                    </div>
+                    <div class="w-10 h-10 bg-black flex items-center justify-center text-white text-xs font-black" vid="53">Y</div>
+                </div>
+            </header>
+
+            <div class="p-12 max-w-7xl mx-auto w-full" vid="54">
+                <section class="mb-16" vid="55">
+                    <h3 class="text-7xl font-spanish-serif italic font-black mb-12 tracking-tight" vid="56">Configuración</h3>
+
+                    <div class="grid grid-cols-12 gap-12" vid="57">
+
+                        <div class="col-span-7 space-y-12" vid="58">
+
+
+                            <div class="space-y-6" vid="59">
+                                <div class="flex items-center justify-between p-6 border-2 border-black" vid="60">
+                                    <div vid="61">
+                                        <h4 class="font-black text-xl uppercase" vid="62">每日提醒</h4>
+                                        <p class="text-xs font-bold text-black/40 mt-1 uppercase" vid="63">DAILY REMINDERS</p>
+                                    </div>
+                                    <label class="relative inline-flex items-center cursor-pointer" vid="64">
+                                        <input type="checkbox" class="sr-only toggle-checkbox" checked="" vid="65">
+                                        <div class="toggle-track w-14 h-8 bg-black/10 border-2 border-black transition-colors" vid="66">
+                                            <div class="toggle-thumb absolute top-1 left-1 w-6 h-6 bg-black transition-transform" vid="67"></div>
+                                        </div>
+                                    </label>
+                                </div>
+
+                                <div class="flex items-center justify-between p-6 border-2 border-black" vid="68">
+                                    <div vid="69">
+                                        <h4 class="font-black text-xl uppercase" vid="70">音效反馈</h4>
+                                        <p class="text-xs font-bold text-black/40 mt-1 uppercase" vid="71">SOUND EFFECTS</p>
+                                    </div>
+                                    <label class="relative inline-flex items-center cursor-pointer" vid="72">
+                                        <input type="checkbox" class="sr-only toggle-checkbox" checked="" vid="73">
+                                        <div class="toggle-track w-14 h-8 bg-black/10 border-2 border-black transition-colors" vid="74">
+                                            <div class="toggle-thumb absolute top-1 left-1 w-6 h-6 bg-black transition-transform" vid="75"></div>
+                                        </div>
+                                    </label>
+                                </div>
+
+                                <div class="flex items-center justify-between p-6 border-2 border-black" vid="76">
+                                    <div vid="77">
+                                        <h4 class="font-black text-xl uppercase" vid="78">深色模式</h4>
+                                        <p class="text-xs font-bold text-black/40 mt-1 uppercase" vid="79">DARK MODE</p>
+                                    </div>
+                                    <label class="relative inline-flex items-center cursor-pointer" vid="80">
+                                        <input type="checkbox" class="sr-only toggle-checkbox" vid="81">
+                                        <div class="toggle-track w-14 h-8 bg-black/10 border-2 border-black transition-colors" vid="82">
+                                            <div class="toggle-thumb absolute top-1 left-1 w-6 h-6 bg-black transition-transform" vid="83"></div>
+                                        </div>
+                                    </label>
+                                </div>
+                            </div>
+
+
+                            <div vid="84">
+                                <div class="flex items-center justify-between mb-8 border-b-2 border-black pb-2" vid="85">
+                                    <h4 class="text-2xl font-black uppercase tracking-tighter" vid="86">每日目标</h4>
+                                    <div class="w-12 h-2 bg-[#FF4D4D]" vid="87"></div>
+                                </div>
+                                <div class="grid grid-cols-3 gap-6" vid="88">
+                                    <button class="group p-8 border-2 border-black hover:bg-black transition-all" vid="89">
+                                        <span class="block text-6xl font-spanish-serif italic font-black group-hover:text-white" vid="90">15</span>
+                                        <span class="block text-[10px] font-black uppercase mt-2 group-hover:text-[#FF4D4D]" vid="91">轻松</span>
+                                    </button>
+                                    <button class="group p-8 border-4 border-[#FF4D4D] bg-black transition-all" vid="92">
+                                        <span class="block text-6xl font-spanish-serif italic font-black text-white" vid="93">25</span>
+                                        <span class="block text-[10px] font-black uppercase mt-2 text-[#FF4D4D]" vid="94">标准</span>
+                                    </button>
+                                    <button class="group p-8 border-2 border-black hover:bg-black transition-all" vid="95">
+                                        <span class="block text-6xl font-spanish-serif italic font-black group-hover:text-white" vid="96">50</span>
+                                        <span class="block text-[10px] font-black uppercase mt-2 group-hover:text-[#FF4D4D]" vid="97">疯狂</span>
+                                    </button>
+                                </div>
+                            </div>
+
+
+                            <div class="p-8 border-2 border-[#FF4D4D] bg-[#FF4D4D]/5" vid="98">
+                                <div class="flex items-center gap-4 mb-4" vid="99">
+                                    <i class="ph-bold ph-warning-octagon text-3xl text-[#FF4D4D]" vid="100"></i>
+                                    <h4 class="text-xl font-black uppercase" vid="101">危险区域</h4>
+                                </div>
+                                <p class="text-sm font-bold mb-8 max-w-md" vid="102">重置学习进度将永久删除您的所有单词掌握情况、连胜纪录和个性化设置。此操作无法撤销。</p>
+                                <button class="px-8 py-4 bg-black text-white font-black hover:bg-[#FF4D4D] transition-colors uppercase text-sm" vid="103">
+                                    重置所有进度
+                                </button>
+                            </div>
+                        </div>
+
+
+                        <div class="col-span-5" vid="104">
+                            <div class="border-4 border-black p-8" vid="105">
+                                <div class="flex justify-between items-end mb-8" vid="106">
+                                    <h4 class="text-xl font-black uppercase tracking-tight" vid="107">STREAK CALENDAR</h4>
+                                    <div class="text-right" vid="108">
+                                        <span class="text-[10px] font-black text-black/40 block uppercase" vid="109">CURRENT</span>
+                                        <span class="text-4xl font-black" vid="110">12 <span class="text-lg opacity-40" vid="111">WKS</span></span>
+                                    </div>
+                                </div>
+
+                                <div class="grid grid-cols-7 gap-2 mb-8" vid="112">
+
+
+                                    <div class="aspect-square bg-[#FF4D4D] border border-black/10" vid="113"></div>
+                                    <div class="aspect-square bg-[#FF4D4D] border border-black/10" vid="114"></div>
+                                    <div class="aspect-square bg-[#FF4D4D] border border-black/10" vid="115"></div>
+                                    <div class="aspect-square bg-[#FF4D4D] border border-black/10" vid="116"></div>
+                                    <div class="aspect-square bg-[#FF4D4D] border border-black/10" vid="117"></div>
+                                    <div class="aspect-square bg-[#FF4D4D] border border-black/10" vid="118"></div>
+                                    <div class="aspect-square bg-[#FF4D4D] border border-black/10" vid="119"></div>
+
+
+                                    <div class="aspect-square bg-[#FF4D4D] border border-black/10" vid="120"></div>
+                                    <div class="aspect-square bg-[#FF4D4D] border border-black/10" vid="121"></div>
+                                    <div class="aspect-square bg-[#FF4D4D] border border-black/10" vid="122"></div>
+                                    <div class="aspect-square bg-[#FF4D4D] border border-black/10" vid="123"></div>
+                                    <div class="aspect-square bg-[#FF4D4D] border border-black/10" vid="124"></div>
+                                    <div class="aspect-square bg-black/5 border border-black/10" vid="125"></div>
+                                    <div class="aspect-square bg-black/5 border border-black/10" vid="126"></div>
+
+
+                                    <div class="aspect-square bg-black/5 border border-black/10" vid="127"></div>
+                                    <div class="aspect-square bg-black/5 border border-black/10" vid="128"></div>
+                                    <div class="aspect-square bg-black/5 border border-black/10" vid="129"></div>
+                                    <div class="aspect-square bg-black/5 border border-black/10" vid="130"></div>
+                                    <div class="aspect-square bg-black/5 border border-black/10" vid="131"></div>
+                                    <div class="aspect-square bg-black/5 border border-black/10" vid="132"></div>
+                                    <div class="aspect-square bg-black/5 border border-black/10" vid="133"></div>
+
+                                    <div class="aspect-square bg-black/5 border border-black/10" vid="134"></div>
+                                    <div class="aspect-square bg-black/5 border border-black/10" vid="135"></div>
+                                    <div class="aspect-square bg-black/5 border border-black/10" vid="136"></div>
+                                    <div class="aspect-square bg-black/5 border border-black/10" vid="137"></div>
+                                    <div class="aspect-square bg-black/5 border border-black/10" vid="138"></div>
+                                    <div class="aspect-square bg-black/5 border border-black/10" vid="139"></div>
+                                    <div class="aspect-square bg-black/5 border border-black/10" vid="140"></div>
+
+                                    <div class="aspect-square bg-black/5 border border-black/10" vid="141"></div>
+                                    <div class="aspect-square bg-black/5 border border-black/10" vid="142"></div>
+                                    <div class="aspect-square bg-black/5 border border-black/10" vid="143"></div>
+                                    <div class="aspect-square bg-black/5 border border-black/10" vid="144"></div>
+                                    <div class="aspect-square bg-black/5 border border-black/10" vid="145"></div>
+                                    <div class="aspect-square bg-black/5 border border-black/10" vid="146"></div>
+                                    <div class="aspect-square bg-black/5 border border-black/10" vid="147"></div>
+
+                                    <div class="aspect-square bg-black/5 border border-black/10" vid="148"></div>
+                                    <div class="aspect-square bg-black/5 border border-black/10" vid="149"></div>
+                                    <div class="aspect-square bg-black/5 border border-black/10" vid="150"></div>
+                                    <div class="aspect-square bg-black/5 border border-black/10" vid="151"></div>
+                                    <div class="aspect-square bg-black/5 border border-black/10" vid="152"></div>
+                                    <div class="aspect-square bg-black/5 border border-black/10" vid="153"></div>
+                                    <div class="aspect-square bg-black/5 border border-black/10" vid="154"></div>
+                                </div>
+
+                                <div class="border-t-2 border-black pt-6" vid="155">
+                                    <div class="flex items-center justify-between mb-4" vid="156">
+                                        <span class="text-[10px] font-black uppercase tracking-widest text-black/40" vid="157">ESTADÍSTICAS</span>
+                                        <span class="text-xs font-black uppercase" vid="158">VIEW DETAILED REPORT</span>
+                                    </div>
+                                    <div class="space-y-4" vid="159">
+                                        <div class="flex justify-between" vid="160">
+                                            <span class="font-bold uppercase text-xs" vid="161">最佳连胜</span>
+                                            <span class="font-black" vid="162">42 DAYS</span>
+                                        </div>
+                                        <div class="flex justify-between" vid="163">
+                                            <span class="font-bold uppercase text-xs" vid="164">完成课程</span>
+                                            <span class="font-black" vid="165">8 / 22</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="mt-8 bg-black p-8 flex items-center justify-between group cursor-pointer" vid="166">
+                                <div vid="167">
+                                    <h5 class="text-white font-black text-xl leading-tight" vid="168">需要帮助?</h5>
+                                    <p class="text-[#FF4D4D] text-[10px] font-black uppercase tracking-widest mt-1" vid="169">CONTACT SUPPORT</p>
+                                </div>
+                                <i class="ph-bold ph-arrow-right text-white text-3xl group-hover:translate-x-2 transition-transform" vid="170"></i>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </main>
+    </div>
+
+
+</body></html>
